@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "jobs": [
   {
    "id": "68c8b5903d19",
@@ -499,6 +499,25 @@
    "source": "indeed"
   },
   {
+   "id": "66232660bfb9",
+   "company": "Accenture (incl. Accenture Strategy, Northstream)",
+   "title": "Song Service - Advisory intern February 2027",
+   "type": "Internship",
+   "areas": [
+    "Consulting"
+   ],
+   "cities": [
+    "Amsterdam"
+   ],
+   "period": "Start Feb 2027",
+   "deadline": null,
+   "posted": "2026-10-27",
+   "first_seen": "2026-11-07",
+   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Song-Service---Advisory-intern-February-2026_R00366533-1/apply",
+   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Song-Service---Advisory-intern-February-2026_R00366533-1",
+   "source": "workday"
+  },
+  {
    "id": "1090788f5dc0",
    "company": "Accenture (incl. Accenture Strategy, Northstream)",
    "title": "Thesis Internship - Talent",
@@ -614,25 +633,6 @@
    "source": "workday"
   },
   {
-   "id": "aecfede0ad39",
-   "company": "Accenture (incl. Accenture Strategy, Northstream)",
-   "title": "Accenture Spring Internship 2027, Song",
-   "type": "Internship",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Helsinki"
-   ],
-   "period": "Spring 2027",
-   "deadline": null,
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Song_R00374838/apply",
-   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Song_R00374838",
-   "source": "workday"
-  },
-  {
    "id": "efdee5b66ba9",
    "company": "Accenture (incl. Accenture Strategy, Northstream)",
    "title": "Werkstudent – Technology, Strategy and Transformation Internship",
@@ -649,44 +649,6 @@
    "first_seen": "2026-11-07",
    "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Portfolio-Management-Working-Internship---Technology--Strategy-and-Transformation_R00346801/apply",
    "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Portfolio-Management-Working-Internship---Technology--Strategy-and-Transformation_R00346801",
-   "source": "workday"
-  },
-  {
-   "id": "4665d8216aa2",
-   "company": "Accenture (incl. Accenture Strategy, Northstream)",
-   "title": "Accenture Spring Internship 2027, Digital Core",
-   "type": "Internship",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Helsinki"
-   ],
-   "period": "Spring 2027",
-   "deadline": null,
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Digital-Core_R00375344/apply",
-   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Digital-Core_R00375344",
-   "source": "workday"
-  },
-  {
-   "id": "7dbdf60a0e72",
-   "company": "Accenture (incl. Accenture Strategy, Northstream)",
-   "title": "Accenture Spring Internship 2027, Industry & Enterprise",
-   "type": "Internship",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Helsinki"
-   ],
-   "period": "Spring 2027",
-   "deadline": null,
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Industry---Enterprise_R00374229/apply",
-   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Industry---Enterprise_R00374229",
    "source": "workday"
   },
   {
@@ -728,6 +690,83 @@
    "source": "workday"
   },
   {
+   "id": "4665d8216aa2",
+   "company": "Accenture (incl. Accenture Strategy, Northstream)",
+   "title": "Accenture Spring Internship 2027, Digital Core",
+   "type": "Internship",
+   "areas": [
+    "Consulting"
+   ],
+   "cities": [
+    "Helsinki"
+   ],
+   "period": "Spring 2027",
+   "deadline": null,
+   "posted": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Digital-Core_R00375344/apply",
+   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Digital-Core_R00375344",
+   "source": "workday"
+  },
+  {
+   "id": "7dbdf60a0e72",
+   "company": "Accenture (incl. Accenture Strategy, Northstream)",
+   "title": "Accenture Spring Internship 2027, Industry & Enterprise",
+   "type": "Internship",
+   "areas": [
+    "Consulting"
+   ],
+   "cities": [
+    "Helsinki"
+   ],
+   "period": "Spring 2027",
+   "deadline": null,
+   "posted": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Industry---Enterprise_R00374229/apply",
+   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Industry---Enterprise_R00374229",
+   "source": "workday"
+  },
+  {
+   "id": "aecfede0ad39",
+   "company": "Accenture (incl. Accenture Strategy, Northstream)",
+   "title": "Accenture Spring Internship 2027, Song",
+   "type": "Internship",
+   "areas": [
+    "Consulting"
+   ],
+   "cities": [
+    "Helsinki"
+   ],
+   "period": "Spring 2027",
+   "deadline": null,
+   "posted": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Song_R00374838/apply",
+   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Song_R00374838",
+   "source": "workday"
+  },
+  {
+   "id": "057929bb4128",
+   "company": "Accenture (incl. Accenture Strategy, Northstream)",
+   "title": "Junior SAP Finance Consultant",
+   "type": "Junior",
+   "areas": [
+    "Consulting",
+    "Finance"
+   ],
+   "cities": [
+    "Stockholm"
+   ],
+   "period": null,
+   "deadline": null,
+   "posted": "2026-11-25",
+   "first_seen": "2026-11-25",
+   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Junior-SAP-Finance-Consultant_R00372818/apply",
+   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Junior-SAP-Finance-Consultant_R00372818",
+   "source": "workday"
+  },
+  {
    "id": "650240220365",
    "company": "Accenture (incl. Accenture Strategy, Northstream)",
    "title": "Thesis Internship Energy & Utilities Industry – Balanceren van warmte en elektriciteit: de rol van hybride warmtesystemen bij het verminderen van netcongestie",
@@ -744,25 +783,6 @@
    "first_seen": "2026-11-07",
    "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/THESIS-INTERN-UTILITIES-STRATEGY---CONSULTING---Balanceren-van-warmte-en-elektriciteit--de-rol-van-hybride-warmtesystemen-bij-het-verminderen-van-netcongestie_R00338294/apply",
    "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/THESIS-INTERN-UTILITIES-STRATEGY---CONSULTING---Balanceren-van-warmte-en-elektriciteit--de-rol-van-hybride-warmtesystemen-bij-het-verminderen-van-netcongestie_R00338294",
-   "source": "workday"
-  },
-  {
-   "id": "66232660bfb9",
-   "company": "Accenture (incl. Accenture Strategy, Northstream)",
-   "title": "Song Service - Advisory intern February 2027",
-   "type": "Internship",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Amsterdam"
-   ],
-   "period": "Start Feb 2027",
-   "deadline": null,
-   "posted": "2026-10-27",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Song-Service---Advisory-intern-February-2026_R00366533-1/apply",
-   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Song-Service---Advisory-intern-February-2026_R00366533-1",
    "source": "workday"
   },
   {
@@ -843,26 +863,6 @@
    "first_seen": "2026-11-13",
    "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Oslo/Graduate-2027---Supply-Chain---Engineering_R00372105/apply",
    "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Oslo/Graduate-2027---Supply-Chain---Engineering_R00372105",
-   "source": "workday"
-  },
-  {
-   "id": "057929bb4128",
-   "company": "Accenture (incl. Accenture Strategy, Northstream)",
-   "title": "Junior SAP Finance Consultant",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Finance"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-25",
-   "first_seen": "2026-11-25",
-   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Junior-SAP-Finance-Consultant_R00372818/apply",
-   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Junior-SAP-Finance-Consultant_R00372818",
    "source": "workday"
   },
   {
@@ -3697,25 +3697,6 @@
    "source": "workday"
   },
   {
-   "id": "58ee4c1a1491",
-   "company": "Oliver Wyman",
-   "title": "NERA Summer Internship 2027 - London",
-   "type": "Internship",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "London"
-   ],
-   "period": "Summer 2027",
-   "deadline": null,
-   "posted": "2026-10-26",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208/apply",
-   "ad_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208",
-   "source": "workday"
-  },
-  {
    "id": "465540bbca42",
    "company": "Oliver Wyman",
    "title": "Oliver Wyman - Core Consulting Group - Intern  (m/f/d) - Zurich",
@@ -3732,6 +3713,25 @@
    "first_seen": "2026-11-07",
    "apply_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Zurich---Lowenstrasse/Oliver-Wyman---Core-Consulting-Group---Intern---m-f-d----Zurich_R_326808-1/apply",
    "ad_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Zurich---Lowenstrasse/Oliver-Wyman---Core-Consulting-Group---Intern---m-f-d----Zurich_R_326808-1",
+   "source": "workday"
+  },
+  {
+   "id": "58ee4c1a1491",
+   "company": "Oliver Wyman",
+   "title": "NERA Summer Internship 2027 - London",
+   "type": "Internship",
+   "areas": [
+    "Consulting"
+   ],
+   "cities": [
+    "London"
+   ],
+   "period": "Summer 2027",
+   "deadline": null,
+   "posted": "2026-10-26",
+   "first_seen": "2026-11-07",
+   "apply_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208/apply",
+   "ad_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208",
    "source": "workday"
   },
   {
@@ -5139,19 +5139,19 @@
   {
    "name": "Citi",
    "ok": true,
-   "count": 34,
+   "count": 32,
    "error": null
   },
   {
    "name": "Bank of America",
    "ok": true,
-   "count": 57,
+   "count": 59,
    "error": null
   },
   {
    "name": "Barclays",
    "ok": true,
-   "count": 13,
+   "count": 14,
    "error": null
   },
   {
@@ -5205,13 +5205,13 @@
   {
    "name": "SEB",
    "ok": true,
-   "count": 164,
+   "count": 161,
    "error": null
   },
   {
    "name": "Swedbank",
    "ok": true,
-   "count": 64,
+   "count": 62,
    "error": null
   },
   {
@@ -5223,7 +5223,7 @@
   {
    "name": "Avanza",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": null
   },
   {
@@ -5247,13 +5247,13 @@
   {
    "name": "Skandia",
    "ok": true,
-   "count": 20,
+   "count": 22,
    "error": null
   },
   {
    "name": "Oliver Wyman",
    "ok": true,
-   "count": 72,
+   "count": 73,
    "error": null
   },
   {
@@ -5265,13 +5265,13 @@
   {
    "name": "Strategy& (PwC)",
    "ok": true,
-   "count": 33,
+   "count": 32,
    "error": null
   },
   {
    "name": "Accenture (incl. Accenture Strategy, Northstream)",
    "ok": true,
-   "count": 365,
+   "count": 357,
    "error": null
   },
   {
@@ -5283,7 +5283,7 @@
   {
    "name": "PA Consulting",
    "ok": true,
-   "count": 187,
+   "count": 186,
    "error": null
   },
   {
@@ -5295,7 +5295,7 @@
   {
    "name": "Ramboll Management Consulting",
    "ok": true,
-   "count": 1006,
+   "count": 1015,
    "error": null
   },
   {
@@ -5397,7 +5397,7 @@
   {
    "name": "Investment AB Latour",
    "ok": true,
-   "count": 58,
+   "count": 60,
    "error": null
   },
   {
@@ -5463,7 +5463,7 @@
   {
    "name": "ABB",
    "ok": true,
-   "count": 13,
+   "count": 14,
    "error": null
   },
   {
@@ -5487,19 +5487,19 @@
   {
    "name": "Vattenfall",
    "ok": true,
-   "count": 208,
+   "count": 206,
    "error": null
   },
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1758,
+   "count": 1733,
    "error": null
   },
   {
    "name": "Spotify",
    "ok": true,
-   "count": 97,
+   "count": 98,
    "error": null
   },
   {
@@ -5553,13 +5553,13 @@
   {
    "name": "Voi",
    "ok": true,
-   "count": 87,
+   "count": 89,
    "error": null
   },
   {
    "name": "Kry",
    "ok": true,
-   "count": 51,
+   "count": 52,
    "error": null
   },
   {
@@ -5571,7 +5571,7 @@
   {
    "name": "JobTech",
    "ok": true,
-   "count": 1794,
+   "count": 1743,
    "error": null
   }
  ],
