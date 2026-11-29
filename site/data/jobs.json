@@ -1,25 +1,6 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "jobs": [
-  {
-   "id": "68c8b5903d19",
-   "company": "Accenture (incl. Accenture Strategy, Northstream)",
-   "title": "Accenture Spring Internship 2027",
-   "type": "Internship",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": "Spring 2027",
-   "deadline": "2026-11-29",
-   "posted": "2026-09-25",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Accenture-Spring-Internship-2027_R00358147/apply",
-   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Accenture-Spring-Internship-2027_R00358147",
-   "source": "workday"
-  },
   {
    "id": "0332cfcecddd",
    "company": "Accenture (incl. Accenture Strategy, Northstream)",
@@ -690,83 +671,6 @@
    "source": "workday"
   },
   {
-   "id": "4665d8216aa2",
-   "company": "Accenture (incl. Accenture Strategy, Northstream)",
-   "title": "Accenture Spring Internship 2027, Digital Core",
-   "type": "Internship",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Helsinki"
-   ],
-   "period": "Spring 2027",
-   "deadline": null,
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Digital-Core_R00375344/apply",
-   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Digital-Core_R00375344",
-   "source": "workday"
-  },
-  {
-   "id": "7dbdf60a0e72",
-   "company": "Accenture (incl. Accenture Strategy, Northstream)",
-   "title": "Accenture Spring Internship 2027, Industry & Enterprise",
-   "type": "Internship",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Helsinki"
-   ],
-   "period": "Spring 2027",
-   "deadline": null,
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Industry---Enterprise_R00374229/apply",
-   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Industry---Enterprise_R00374229",
-   "source": "workday"
-  },
-  {
-   "id": "aecfede0ad39",
-   "company": "Accenture (incl. Accenture Strategy, Northstream)",
-   "title": "Accenture Spring Internship 2027, Song",
-   "type": "Internship",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Helsinki"
-   ],
-   "period": "Spring 2027",
-   "deadline": null,
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Song_R00374838/apply",
-   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Song_R00374838",
-   "source": "workday"
-  },
-  {
-   "id": "057929bb4128",
-   "company": "Accenture (incl. Accenture Strategy, Northstream)",
-   "title": "Junior SAP Finance Consultant",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Finance"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-25",
-   "first_seen": "2026-11-25",
-   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Junior-SAP-Finance-Consultant_R00372818/apply",
-   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Junior-SAP-Finance-Consultant_R00372818",
-   "source": "workday"
-  },
-  {
    "id": "650240220365",
    "company": "Accenture (incl. Accenture Strategy, Northstream)",
    "title": "Thesis Internship Energy & Utilities Industry – Balanceren van warmte en elektriciteit: de rol van hybride warmtesystemen bij het verminderen van netcongestie",
@@ -863,6 +767,26 @@
    "first_seen": "2026-11-13",
    "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Oslo/Graduate-2027---Supply-Chain---Engineering_R00372105/apply",
    "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Oslo/Graduate-2027---Supply-Chain---Engineering_R00372105",
+   "source": "workday"
+  },
+  {
+   "id": "057929bb4128",
+   "company": "Accenture (incl. Accenture Strategy, Northstream)",
+   "title": "Junior SAP Finance Consultant",
+   "type": "Junior",
+   "areas": [
+    "Consulting",
+    "Finance"
+   ],
+   "cities": [
+    "Stockholm"
+   ],
+   "period": null,
+   "deadline": null,
+   "posted": "2026-11-25",
+   "first_seen": "2026-11-25",
+   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Junior-SAP-Finance-Consultant_R00372818/apply",
+   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Junior-SAP-Finance-Consultant_R00372818",
    "source": "workday"
   },
   {
@@ -5205,7 +5129,7 @@
   {
    "name": "SEB",
    "ok": true,
-   "count": 161,
+   "count": 162,
    "error": null
   },
   {
@@ -5271,7 +5195,7 @@
   {
    "name": "Accenture (incl. Accenture Strategy, Northstream)",
    "ok": true,
-   "count": 357,
+   "count": 358,
    "error": null
   },
   {
@@ -5283,7 +5207,7 @@
   {
    "name": "PA Consulting",
    "ok": true,
-   "count": 186,
+   "count": 184,
    "error": null
   },
   {
@@ -5295,7 +5219,7 @@
   {
    "name": "Ramboll Management Consulting",
    "ok": true,
-   "count": 1015,
+   "count": 1010,
    "error": null
   },
   {
@@ -5487,13 +5411,13 @@
   {
    "name": "Vattenfall",
    "ok": true,
-   "count": 206,
+   "count": 205,
    "error": null
   },
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1733,
+   "count": 1712,
    "error": null
   },
   {
@@ -5505,7 +5429,7 @@
   {
    "name": "Stegra",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "error": null
   },
   {
@@ -5571,7 +5495,7 @@
   {
    "name": "JobTech",
    "ok": true,
-   "count": 1743,
+   "count": 1725,
    "error": null
   }
  ],
