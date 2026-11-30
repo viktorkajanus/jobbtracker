@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "jobs": [
   {
    "id": "0332cfcecddd",
@@ -614,6 +614,25 @@
    "source": "workday"
   },
   {
+   "id": "aecfede0ad39",
+   "company": "Accenture (incl. Accenture Strategy, Northstream)",
+   "title": "Accenture Spring Internship 2027, Song",
+   "type": "Internship",
+   "areas": [
+    "Consulting"
+   ],
+   "cities": [
+    "Helsinki"
+   ],
+   "period": "Spring 2027",
+   "deadline": null,
+   "posted": "2026-11-27",
+   "first_seen": "2026-11-30",
+   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Song_R00374838/apply",
+   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Song_R00374838",
+   "source": "workday"
+  },
+  {
    "id": "efdee5b66ba9",
    "company": "Accenture (incl. Accenture Strategy, Northstream)",
    "title": "Werkstudent – Technology, Strategy and Transformation Internship",
@@ -630,6 +649,44 @@
    "first_seen": "2026-11-07",
    "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Portfolio-Management-Working-Internship---Technology--Strategy-and-Transformation_R00346801/apply",
    "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Portfolio-Management-Working-Internship---Technology--Strategy-and-Transformation_R00346801",
+   "source": "workday"
+  },
+  {
+   "id": "4665d8216aa2",
+   "company": "Accenture (incl. Accenture Strategy, Northstream)",
+   "title": "Accenture Spring Internship 2027, Digital Core",
+   "type": "Internship",
+   "areas": [
+    "Consulting"
+   ],
+   "cities": [
+    "Helsinki"
+   ],
+   "period": "Spring 2027",
+   "deadline": null,
+   "posted": "2026-11-27",
+   "first_seen": "2026-11-30",
+   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Digital-Core_R00375344/apply",
+   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Digital-Core_R00375344",
+   "source": "workday"
+  },
+  {
+   "id": "7dbdf60a0e72",
+   "company": "Accenture (incl. Accenture Strategy, Northstream)",
+   "title": "Accenture Spring Internship 2027, Industry & Enterprise",
+   "type": "Internship",
+   "areas": [
+    "Consulting"
+   ],
+   "cities": [
+    "Helsinki"
+   ],
+   "period": "Spring 2027",
+   "deadline": null,
+   "posted": "2026-11-27",
+   "first_seen": "2026-11-30",
+   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Industry---Enterprise_R00374229/apply",
+   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Industry---Enterprise_R00374229",
    "source": "workday"
   },
   {
@@ -1308,25 +1365,6 @@
    "source": "linkedin"
   },
   {
-   "id": "6e4687bd957f",
-   "company": "Barclays",
-   "title": "Banking Off Cycle Internship Programme 2027 Amsterdam",
-   "type": "Internship",
-   "areas": [
-    "IB"
-   ],
-   "cities": [
-    "Amsterdam"
-   ],
-   "period": "Summer 2027",
-   "deadline": null,
-   "posted": "2026-09-22",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Amsterdam-SOM-Building/Banking-Off-Cycle-Internship-Programme-2027-Amsterdam_JR-0000124409/apply",
-   "ad_url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Amsterdam-SOM-Building/Banking-Off-Cycle-Internship-Programme-2027-Amsterdam_JR-0000124409",
-   "source": "workday"
-  },
-  {
    "id": "a5241af78151",
    "company": "Barclays",
    "title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Frankfurt",
@@ -1591,6 +1629,25 @@
    "source": "linkedin"
   },
   {
+   "id": "e8ae10f97e70",
+   "company": "Blackstone Campus",
+   "title": "2027 Blackstone Strategic Partners Off Cycle Intern (London)",
+   "type": "Internship",
+   "areas": [
+    "Strategy"
+   ],
+   "cities": [
+    "London"
+   ],
+   "period": "Q4 2026",
+   "deadline": null,
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-07",
+   "apply_url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Strategic-Partners-Off-Cycle-Intern--London-_45297/apply",
+   "ad_url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Strategic-Partners-Off-Cycle-Intern--London-_45297",
+   "source": "workday"
+  },
+  {
    "id": "6cfe4348979c",
    "company": "Blackstone Campus",
    "title": "2027 Blackstone Real Estate Debt Strategies Summer Analyst - Private Investments & Capital Markets (London)",
@@ -1608,25 +1665,6 @@
    "first_seen": "2026-11-07",
    "apply_url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Debt-Strategies-Summer-Analyst---Private-Investments---Capital-Markets--London-_43199/apply",
    "ad_url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Debt-Strategies-Summer-Analyst---Private-Investments---Capital-Markets--London-_43199",
-   "source": "workday"
-  },
-  {
-   "id": "e8ae10f97e70",
-   "company": "Blackstone Campus",
-   "title": "2027 Blackstone Strategic Partners Off Cycle Intern (London)",
-   "type": "Internship",
-   "areas": [
-    "Strategy"
-   ],
-   "cities": [
-    "London"
-   ],
-   "period": "Q4 2026",
-   "deadline": null,
-   "posted": "2026-09-04",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Strategic-Partners-Off-Cycle-Intern--London-_45297/apply",
-   "ad_url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Strategic-Partners-Off-Cycle-Intern--London-_45297",
    "source": "workday"
   },
   {
@@ -2334,25 +2372,6 @@
    "source": "linkedin"
   },
   {
-   "id": "34f2c0a7bc43",
-   "company": "Deloitte",
-   "title": "Juniora Analysts till Operations Transformation, Engineering, AI & Data (Stockholm) – Jan 2027",
-   "type": "Junior",
-   "areas": [
-    "Strategy"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": "Start Jan 2027",
-   "deadline": null,
-   "posted": "2026-10-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4481596760/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4481596760/",
-   "source": "linkedin"
-  },
-  {
    "id": "0940e7f2da96",
    "company": "Deloitte",
    "title": "Juniora Analysts till Enterprise Technology & Performance (Stockholm) - Aug 2027",
@@ -2390,6 +2409,83 @@
    "source": "linkedin"
   },
   {
+   "id": "6c99e379cebc",
+   "company": "Deloitte",
+   "title": "Junior Consultant to M&A Transaction Services (Malmö) - Aug 2027",
+   "type": "Junior",
+   "areas": [
+    "M&A",
+    "Consulting"
+   ],
+   "cities": [
+    "Malmö"
+   ],
+   "period": "Start Aug 2027",
+   "deadline": null,
+   "posted": "2026-10-17",
+   "first_seen": "2026-11-07",
+   "apply_url": "https://www.linkedin.com/jobs/view/4480367908/",
+   "ad_url": "https://www.linkedin.com/jobs/view/4480367908/",
+   "source": "linkedin"
+  },
+  {
+   "id": "c7cdd4c4dc9e",
+   "company": "Deloitte Sweden",
+   "title": "Juniora Analysts till Operations Transformation, Engineering, AI & Data (Stockholm) – Jan 2027",
+   "type": "Junior",
+   "areas": [
+    "Strategy"
+   ],
+   "cities": [
+    "Stockholm"
+   ],
+   "period": "Start Jan 2027",
+   "deadline": null,
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000164248303",
+   "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000164248303",
+   "source": "smartrecruiters"
+  },
+  {
+   "id": "87c17e62fa4c",
+   "company": "Deloitte Sweden",
+   "title": "Juniora Analysts till Deloitte Digital (Stockholm) - Aug 2027",
+   "type": "Junior",
+   "areas": [
+    "Audit"
+   ],
+   "cities": [
+    "Stockholm"
+   ],
+   "period": "Start Aug 2027",
+   "deadline": null,
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000164249249",
+   "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000164249249",
+   "source": "smartrecruiters"
+  },
+  {
+   "id": "0a5f43ea8d89",
+   "company": "Deloitte Sweden",
+   "title": "Juniora Analysts till Deloitte Digital (Stockholm) - Jan 2027",
+   "type": "Junior",
+   "areas": [
+    "Audit"
+   ],
+   "cities": [
+    "Stockholm"
+   ],
+   "period": "Start Jan 2027",
+   "deadline": null,
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000164249538",
+   "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000164249538",
+   "source": "smartrecruiters"
+  },
+  {
    "id": "85454bec1f08",
    "company": "Deloitte Sweden",
    "title": "Juniora Analysts till Finance Transformation (Stockholm) – Aug 2027",
@@ -2407,25 +2503,6 @@
    "first_seen": "2026-11-27",
    "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000164017059",
    "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000164017059",
-   "source": "smartrecruiters"
-  },
-  {
-   "id": "15a361ac9fb6",
-   "company": "Deloitte Sweden",
-   "title": "Juniora Analysts till Deloitte Digital (Stockholm) - Jan 2027",
-   "type": "Junior",
-   "areas": [
-    "Audit"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": "Start Jan 2027",
-   "deadline": null,
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000163206798",
-   "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000163206798",
    "source": "smartrecruiters"
   },
   {
@@ -2542,45 +2619,6 @@
    "first_seen": "2026-11-07",
    "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000156594221",
    "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000156594221",
-   "source": "smartrecruiters"
-  },
-  {
-   "id": "42bf155b8ea5",
-   "company": "Deloitte Sweden",
-   "title": "Juniora Analysts till Deloitte Digital (Stockholm) - Aug 2027",
-   "type": "Junior",
-   "areas": [
-    "Audit"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": "Start Aug 2027",
-   "deadline": null,
-   "posted": "2026-10-17",
-   "first_seen": "2026-11-08",
-   "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000156132258",
-   "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000156132258",
-   "source": "smartrecruiters"
-  },
-  {
-   "id": "be8217496f87",
-   "company": "Deloitte Sweden",
-   "title": "Junior Consultant to M&A Transaction Services (Malmö) - Aug 2027",
-   "type": "Junior",
-   "areas": [
-    "M&A",
-    "Consulting"
-   ],
-   "cities": [
-    "Malmö"
-   ],
-   "period": "Start Aug 2027",
-   "deadline": null,
-   "posted": "2026-10-16",
-   "first_seen": "2026-11-08",
-   "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000156005872",
-   "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000156005872",
    "source": "smartrecruiters"
   },
   {
@@ -3621,25 +3659,6 @@
    "source": "workday"
   },
   {
-   "id": "465540bbca42",
-   "company": "Oliver Wyman",
-   "title": "Oliver Wyman - Core Consulting Group - Intern  (m/f/d) - Zurich",
-   "type": "Internship",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Zurich"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-04-30",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Zurich---Lowenstrasse/Oliver-Wyman---Core-Consulting-Group---Intern---m-f-d----Zurich_R_326808-1/apply",
-   "ad_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Zurich---Lowenstrasse/Oliver-Wyman---Core-Consulting-Group---Intern---m-f-d----Zurich_R_326808-1",
-   "source": "workday"
-  },
-  {
    "id": "58ee4c1a1491",
    "company": "Oliver Wyman",
    "title": "NERA Summer Internship 2027 - London",
@@ -3656,6 +3675,25 @@
    "first_seen": "2026-11-07",
    "apply_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208/apply",
    "ad_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208",
+   "source": "workday"
+  },
+  {
+   "id": "465540bbca42",
+   "company": "Oliver Wyman",
+   "title": "Oliver Wyman - Core Consulting Group - Intern  (m/f/d) - Zurich",
+   "type": "Internship",
+   "areas": [
+    "Consulting"
+   ],
+   "cities": [
+    "Zurich"
+   ],
+   "period": null,
+   "deadline": null,
+   "posted": "2026-04-30",
+   "first_seen": "2026-11-07",
+   "apply_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Zurich---Lowenstrasse/Oliver-Wyman---Core-Consulting-Group---Intern---m-f-d----Zurich_R_326808-1/apply",
+   "ad_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Zurich---Lowenstrasse/Oliver-Wyman---Core-Consulting-Group---Intern---m-f-d----Zurich_R_326808-1",
    "source": "workday"
   },
   {
@@ -3770,25 +3808,6 @@
    "first_seen": "2026-11-08",
    "apply_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Copenhagen---Tromsogade/Associate-Placement-Specialist---Placement_R_363337-1/apply",
    "ad_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Copenhagen---Tromsogade/Associate-Placement-Specialist---Placement_R_363337-1",
-   "source": "workday"
-  },
-  {
-   "id": "e61517f8b4ae",
-   "company": "Oliver Wyman",
-   "title": "Oliver Wyman – 2027 Entry-level Consultant (m/f/d) – Copenhagen",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Copenhagen"
-   ],
-   "period": "2027",
-   "deadline": null,
-   "posted": "2026-09-09",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Copenhagen---Tromsogade/Oliver-Wyman---2027-Entry-level-Consultant--m-f-d----Copenhagen_R_351078-1/apply",
-   "ad_url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Copenhagen---Tromsogade/Oliver-Wyman---2027-Entry-level-Consultant--m-f-d----Copenhagen_R_351078-1",
    "source": "workday"
   },
   {
@@ -5063,7 +5082,7 @@
   {
    "name": "Citi",
    "ok": true,
-   "count": 32,
+   "count": 34,
    "error": null
   },
   {
@@ -5075,7 +5094,7 @@
   {
    "name": "Barclays",
    "ok": true,
-   "count": 14,
+   "count": 8,
    "error": null
   },
   {
@@ -5105,7 +5124,7 @@
   {
    "name": "Houlihan Lokey",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "error": null
   },
   {
@@ -5135,7 +5154,7 @@
   {
    "name": "Swedbank",
    "ok": true,
-   "count": 62,
+   "count": 60,
    "error": null
   },
   {
@@ -5147,7 +5166,7 @@
   {
    "name": "Avanza",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
@@ -5171,7 +5190,7 @@
   {
    "name": "Skandia",
    "ok": true,
-   "count": 22,
+   "count": 23,
    "error": null
   },
   {
@@ -5183,31 +5202,31 @@
   {
    "name": "Roland Berger",
    "ok": true,
-   "count": 209,
+   "count": 208,
    "error": null
   },
   {
    "name": "Strategy& (PwC)",
    "ok": true,
-   "count": 32,
+   "count": 33,
    "error": null
   },
   {
    "name": "Accenture (incl. Accenture Strategy, Northstream)",
    "ok": true,
-   "count": 358,
+   "count": 360,
    "error": null
   },
   {
    "name": "Implement Consulting Group",
    "ok": true,
-   "count": 65,
+   "count": 62,
    "error": null
   },
   {
    "name": "PA Consulting",
    "ok": true,
-   "count": 184,
+   "count": 187,
    "error": null
   },
   {
@@ -5219,7 +5238,7 @@
   {
    "name": "Ramboll Management Consulting",
    "ok": true,
-   "count": 1010,
+   "count": 999,
    "error": null
   },
   {
@@ -5231,7 +5250,7 @@
   {
    "name": "Opticos",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
@@ -5261,19 +5280,19 @@
   {
    "name": "Deloitte Sweden",
    "ok": true,
-   "count": 117,
+   "count": 116,
    "error": null
   },
   {
    "name": "Grant Thornton Sweden",
    "ok": true,
-   "count": 18,
+   "count": 17,
    "error": null
   },
   {
    "name": "EQT",
    "ok": true,
-   "count": 15,
+   "count": 14,
    "error": null
   },
   {
@@ -5321,7 +5340,7 @@
   {
    "name": "Investment AB Latour",
    "ok": true,
-   "count": 60,
+   "count": 58,
    "error": null
   },
   {
@@ -5339,7 +5358,7 @@
   {
    "name": "Indutrade",
    "ok": true,
-   "count": 12,
+   "count": 13,
    "error": null
   },
   {
@@ -5387,7 +5406,7 @@
   {
    "name": "ABB",
    "ok": true,
-   "count": 14,
+   "count": 15,
    "error": null
   },
   {
@@ -5411,19 +5430,19 @@
   {
    "name": "Vattenfall",
    "ok": true,
-   "count": 205,
+   "count": 182,
    "error": null
   },
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1712,
+   "count": 1667,
    "error": null
   },
   {
    "name": "Spotify",
    "ok": true,
-   "count": 98,
+   "count": 100,
    "error": null
   },
   {
@@ -5459,7 +5478,7 @@
   {
    "name": "AstraZeneca",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": null
   },
   {
@@ -5483,19 +5502,19 @@
   {
    "name": "Kry",
    "ok": true,
-   "count": 52,
+   "count": 51,
    "error": null
   },
   {
    "name": "Trustly",
    "ok": true,
-   "count": 43,
+   "count": 46,
    "error": null
   },
   {
    "name": "JobTech",
    "ok": true,
-   "count": 1725,
+   "count": 1734,
    "error": null
   }
  ],
