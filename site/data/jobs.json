@@ -1,25 +1,6 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "jobs": [
-  {
-   "id": "0332cfcecddd",
-   "company": "Accenture (incl. Accenture Strategy, Northstream)",
-   "title": "Products Working Internship",
-   "type": "Internship",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Amsterdam"
-   ],
-   "period": null,
-   "deadline": "2026-11-30",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Products-Working-Internship_R00367736/apply",
-   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Products-Working-Internship_R00367736",
-   "source": "workday"
-  },
   {
    "id": "6983fccecfc7",
    "company": "Procter & Gamble",
@@ -76,6 +57,25 @@
    "source": "jobtech"
   },
   {
+   "id": "a3a460eaaf8a",
+   "company": "People of Interim & Finance Sweden AB",
+   "title": "Junior redovisningsekonom till ett snabbväxande och teknikdrivet bolag",
+   "type": "Junior",
+   "areas": [
+    "Finance"
+   ],
+   "cities": [
+    "Stockholm"
+   ],
+   "period": null,
+   "deadline": "2026-12-07",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "apply_url": "https://peopleoffinance.se/jobs/1865-junior-redovisningsekonom-till-ett-snabbvaxande-och-teknikdrivet-bolag/?pnty_src=platsbanken",
+   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31799170",
+   "source": "jobtech"
+  },
+  {
    "id": "74c060880e6c",
    "company": "Knowit (incl. Knowit Insight/Experience)",
    "title": "Junior konsult inom försvarssektorn (Nyutexaminerad 2027)",
@@ -115,28 +115,29 @@
    "source": "jobtech"
   },
   {
-   "id": "36dda04f1f78",
-   "company": "Agile Resources AB",
-   "title": "Intern inköpare inom prototypinköp",
-   "type": "Internship",
+   "id": "524b371be970",
+   "company": "Försvarets Materielverk",
+   "title": "Junior strategisk inköpare till affärer som skyddar Sverige",
+   "type": "Junior",
    "areas": [
-    "Supply chain"
+    "Supply chain",
+    "Strategy"
    ],
    "cities": [
-    "Gothenburg"
+    "Stockholm"
    ],
    "period": null,
-   "deadline": "2026-12-24",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-25",
-   "apply_url": "https://recruit.agile.nu/apply/jp-55a00c65ddb925d2?source=platsbanken",
-   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31774070",
+   "deadline": "2026-12-21",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "apply_url": "https://web103.reachmee.com/ext/I009/632/main?site=5&validator=c6f61e06140a11dea49f645bd32cc38d&lang=SE&rmpage=job&rmjob=7545&utm_medium=talentech_publishing&utm_source=jobtip",
+   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31801928",
    "source": "jobtech"
   },
   {
-   "id": "91b4c024b6eb",
-   "company": "SJR in Sweden AB",
-   "title": "Junior Pricing Controller med start i december",
+   "id": "555923123ae1",
+   "company": "Gazella AB",
+   "title": "Junior Redovisningsekonom till BST Brandskyddsteamet",
    "type": "Junior",
    "areas": [
     "Finance"
@@ -145,11 +146,11 @@
     "Stockholm"
    ],
    "period": null,
-   "deadline": "2026-12-24",
-   "posted": "2026-11-25",
-   "first_seen": "2026-11-25",
-   "apply_url": "https://karriar.sjr.se/jobb/2454/ansokan",
-   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31776594",
+   "deadline": "2027-01-01",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "apply_url": "https://gazella.se/jobb/junior-redovisningsekonom-till-bst-brandskyddsteamet-073438/",
+   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31801500",
    "source": "jobtech"
   },
   {
@@ -440,6 +441,25 @@
    "first_seen": "2026-11-07",
    "apply_url": "https://hl.wd1.myworkdayjobs.com/Campus/job/Frankfurt-Germany/XMLNAME-2027-Graduate-Financial-Analyst---Corporate-Finance--Technology-_R3718/apply",
    "ad_url": "https://hl.wd1.myworkdayjobs.com/Campus/job/Frankfurt-Germany/XMLNAME-2027-Graduate-Financial-Analyst---Corporate-Finance--Technology-_R3718",
+   "source": "workday"
+  },
+  {
+   "id": "0332cfcecddd",
+   "company": "Accenture (incl. Accenture Strategy, Northstream)",
+   "title": "Products Working Internship",
+   "type": "Internship",
+   "areas": [
+    "Consulting"
+   ],
+   "cities": [
+    "Amsterdam"
+   ],
+   "period": null,
+   "deadline": "2027-11-30",
+   "posted": "2026-11-24",
+   "first_seen": "2026-11-07",
+   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Products-Working-Internship_R00367736/apply",
+   "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Products-Working-Internship_R00367736",
    "source": "workday"
   },
   {
@@ -1422,25 +1442,6 @@
    "source": "workday"
   },
   {
-   "id": "4fd1865cda95",
-   "company": "Barclays",
-   "title": "Capital Markets Off Cycle Internship Programme 2027 Frankfurt",
-   "type": "Internship",
-   "areas": [
-    "IB"
-   ],
-   "cities": [
-    "Frankfurt"
-   ],
-   "period": "2027",
-   "deadline": null,
-   "posted": "2026-08-25",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Frankfurt-Taunus-Turm/Capital-Markets-Off-Cycle-Internship-Programme-2027-Frankfurt_JR-0000124472-1/apply",
-   "ad_url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Frankfurt-Taunus-Turm/Capital-Markets-Off-Cycle-Internship-Programme-2027-Frankfurt_JR-0000124472-1",
-   "source": "workday"
-  },
-  {
    "id": "31297df75cb8",
    "company": "Barclays",
    "title": "Sales, Trading and Structuring Graduate Programme 2027 Frankfurt",
@@ -2068,25 +2069,6 @@
    "source": "workday"
   },
   {
-   "id": "7762efb4e538",
-   "company": "Citi",
-   "title": "Banking, Corporate Banking, Summer Analyst, Amsterdam - The Netherlands, 2027",
-   "type": "Internship",
-   "areas": [
-    "IB"
-   ],
-   "cities": [
-    "Amsterdam"
-   ],
-   "period": "Summer 2027",
-   "deadline": null,
-   "posted": "2026-09-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://citi.wd5.myworkdayjobs.com/2/job/Amsterdam--Netherlands/Banking--Corporate-Banking--Summer-Analyst--Amsterdam---The-Netherlands--2027_26994567/apply",
-   "ad_url": "https://citi.wd5.myworkdayjobs.com/2/job/Amsterdam--Netherlands/Banking--Corporate-Banking--Summer-Analyst--Amsterdam---The-Netherlands--2027_26994567",
-   "source": "workday"
-  },
-  {
    "id": "056db0ca75b3",
    "company": "Citi",
    "title": "Banking, Investment Banking - Financial Institution Group (FIG), Summer Analyst, London, United Kingdom 2027",
@@ -2218,6 +2200,26 @@
    "first_seen": "2026-11-07",
    "apply_url": "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Banking--Investment-Banking--Full-Time-Analyst--London---United-Kingdom-2027----Applicable-for-2026-Citi-Summer-interns-only-_26992159/apply",
    "ad_url": "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Banking--Investment-Banking--Full-Time-Analyst--London---United-Kingdom-2027----Applicable-for-2026-Citi-Summer-interns-only-_26992159",
+   "source": "workday"
+  },
+  {
+   "id": "19c74644e725",
+   "company": "Citi",
+   "title": "Banking, Financing, Debt Capital Markets, Placement Analyst, London - United Kingdom 2027",
+   "type": "Internship",
+   "areas": [
+    "IB",
+    "Finance"
+   ],
+   "cities": [
+    "London"
+   ],
+   "period": "Start Feb 2026",
+   "deadline": null,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "apply_url": "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Banking--Financing--Debt-Capital-Markets--Placement-Analyst--London---United-Kingdom-2027_26993437/apply",
+   "ad_url": "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Banking--Financing--Debt-Capital-Markets--Placement-Analyst--London---United-Kingdom-2027_26993437",
    "source": "workday"
   },
   {
@@ -2429,6 +2431,25 @@
    "source": "linkedin"
   },
   {
+   "id": "2f78f4ec974b",
+   "company": "Deloitte Sweden",
+   "title": "Join our SAP Graduate Programme at Deloitte Transformation & Technology",
+   "type": "Graduate",
+   "areas": [
+    "Strategy"
+   ],
+   "cities": [
+    "Copenhagen"
+   ],
+   "period": null,
+   "deadline": null,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000164527321",
+   "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000164527321",
+   "source": "smartrecruiters"
+  },
+  {
    "id": "c7cdd4c4dc9e",
    "company": "Deloitte Sweden",
    "title": "Juniora Analysts till Operations Transformation, Engineering, AI & Data (Stockholm) – Jan 2027",
@@ -2619,44 +2640,6 @@
    "first_seen": "2026-11-07",
    "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000156594221",
    "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000156594221",
-   "source": "smartrecruiters"
-  },
-  {
-   "id": "2a3718d447a6",
-   "company": "Deloitte Sweden",
-   "title": "Start your career as an Audit Graduate at Deloitte Copenhagen 2027",
-   "type": "Graduate",
-   "areas": [
-    "Audit"
-   ],
-   "cities": [
-    "Copenhagen"
-   ],
-   "period": "2027",
-   "deadline": null,
-   "posted": "2026-08-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000145221149",
-   "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000145221149",
-   "source": "smartrecruiters"
-  },
-  {
-   "id": "99754c265143",
-   "company": "Deloitte Sweden",
-   "title": "Bliv revisor graduate i 2027 hos Deloitte København",
-   "type": "Graduate",
-   "areas": [
-    "Audit"
-   ],
-   "cities": [
-    "Copenhagen"
-   ],
-   "period": "2027",
-   "deadline": null,
-   "posted": "2026-08-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000145217301",
-   "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000145217301",
    "source": "smartrecruiters"
   },
   {
@@ -2901,23 +2884,6 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4485117230/",
    "ad_url": "https://www.linkedin.com/jobs/view/4485117230/",
    "source": "linkedin"
-  },
-  {
-   "id": "953ceb2d32e9",
-   "company": "H&M Group",
-   "title": "Department Manager Trainee – Amsterdam (35 uur)",
-   "type": "Graduate",
-   "areas": [],
-   "cities": [
-    "Amsterdam"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-12",
-   "first_seen": "2026-11-12",
-   "apply_url": "https://jobs.smartrecruiters.com/HMGroup/744000161286481",
-   "ad_url": "https://jobs.smartrecruiters.com/HMGroup/744000161286481",
-   "source": "smartrecruiters"
   },
   {
    "id": "eecb00b9471d",
@@ -4933,23 +4899,6 @@
    "source": "indeed"
   },
   {
-   "id": "5ddb04385bff",
-   "company": "Vattenfall",
-   "title": "Internship – Computational Fluid Dynamics (CFD), Energy Transfer & Environment",
-   "type": "Internship",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-17",
-   "first_seen": "2026-11-17",
-   "apply_url": "https://jobs.smartrecruiters.com/vattenfall/744000162042980",
-   "ad_url": "https://jobs.smartrecruiters.com/vattenfall/744000162042980",
-   "source": "smartrecruiters"
-  },
-  {
    "id": "91ae4c276afd",
    "company": "Vattenfall",
    "title": "Traineeship WarmteCarrousel",
@@ -5082,19 +5031,19 @@
   {
    "name": "Citi",
    "ok": true,
-   "count": 34,
+   "count": 33,
    "error": null
   },
   {
    "name": "Bank of America",
    "ok": true,
-   "count": 59,
+   "count": 56,
    "error": null
   },
   {
    "name": "Barclays",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
@@ -5124,7 +5073,7 @@
   {
    "name": "Houlihan Lokey",
    "ok": true,
-   "count": 9,
+   "count": 16,
    "error": null
   },
   {
@@ -5148,13 +5097,13 @@
   {
    "name": "SEB",
    "ok": true,
-   "count": 162,
+   "count": 156,
    "error": null
   },
   {
    "name": "Swedbank",
    "ok": true,
-   "count": 60,
+   "count": 58,
    "error": null
   },
   {
@@ -5166,7 +5115,7 @@
   {
    "name": "Avanza",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": null
   },
   {
@@ -5190,13 +5139,13 @@
   {
    "name": "Skandia",
    "ok": true,
-   "count": 23,
+   "count": 24,
    "error": null
   },
   {
    "name": "Oliver Wyman",
    "ok": true,
-   "count": 73,
+   "count": 74,
    "error": null
   },
   {
@@ -5208,13 +5157,13 @@
   {
    "name": "Strategy& (PwC)",
    "ok": true,
-   "count": 33,
+   "count": 34,
    "error": null
   },
   {
    "name": "Accenture (incl. Accenture Strategy, Northstream)",
    "ok": true,
-   "count": 360,
+   "count": 366,
    "error": null
   },
   {
@@ -5226,7 +5175,7 @@
   {
    "name": "PA Consulting",
    "ok": true,
-   "count": 187,
+   "count": 191,
    "error": null
   },
   {
@@ -5238,7 +5187,7 @@
   {
    "name": "Ramboll Management Consulting",
    "ok": true,
-   "count": 999,
+   "count": 943,
    "error": null
   },
   {
@@ -5280,19 +5229,19 @@
   {
    "name": "Deloitte Sweden",
    "ok": true,
-   "count": 116,
+   "count": 100,
    "error": null
   },
   {
    "name": "Grant Thornton Sweden",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "error": null
   },
   {
    "name": "EQT",
    "ok": true,
-   "count": 14,
+   "count": 15,
    "error": null
   },
   {
@@ -5340,7 +5289,7 @@
   {
    "name": "Investment AB Latour",
    "ok": true,
-   "count": 58,
+   "count": 57,
    "error": null
   },
   {
@@ -5388,7 +5337,7 @@
   {
    "name": "Polestar",
    "ok": true,
-   "count": 15,
+   "count": 16,
    "error": null
   },
   {
@@ -5406,7 +5355,7 @@
   {
    "name": "ABB",
    "ok": true,
-   "count": 15,
+   "count": 18,
    "error": null
   },
   {
@@ -5418,7 +5367,7 @@
   {
    "name": "Essity",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": null
   },
   {
@@ -5430,19 +5379,19 @@
   {
    "name": "Vattenfall",
    "ok": true,
-   "count": 182,
+   "count": 192,
    "error": null
   },
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1667,
+   "count": 1687,
    "error": null
   },
   {
    "name": "Spotify",
    "ok": true,
-   "count": 100,
+   "count": 104,
    "error": null
   },
   {
@@ -5496,7 +5445,7 @@
   {
    "name": "Voi",
    "ok": true,
-   "count": 89,
+   "count": 92,
    "error": null
   },
   {
@@ -5514,7 +5463,7 @@
   {
    "name": "JobTech",
    "ok": true,
-   "count": 1734,
+   "count": 1688,
    "error": null
   }
  ],
