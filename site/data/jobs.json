@@ -1,80 +1,6 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-03",
  "jobs": [
-  {
-   "id": "6983fccecfc7",
-   "company": "Procter & Gamble",
-   "title": "Brand Management Summer Internship 2027",
-   "type": "Internship",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": "Summer 2027",
-   "deadline": "2026-12-01",
-   "posted": "2026-10-02",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://pg.wd5.myworkdayjobs.com/1000/job/STOCKHOLM-GENERAL-OFFICE/Brand-Management-Summer-Internship-2027_R000159972/apply",
-   "ad_url": "https://pg.wd5.myworkdayjobs.com/1000/job/STOCKHOLM-GENERAL-OFFICE/Brand-Management-Summer-Internship-2027_R000159972",
-   "source": "workday"
-  },
-  {
-   "id": "785a0a0ee564",
-   "company": "Sodexo AB",
-   "title": "Junior driftcontroller",
-   "type": "Junior",
-   "areas": [
-    "Finance"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": "2026-12-01",
-   "posted": "2026-11-10",
-   "first_seen": "2026-11-10",
-   "apply_url": "https://se.sodexo.com/jobba-hos-oss/lediga-jobb?rmpage=job&rmjob=9250&utm_medium=talentech_publishing&utm_source=jobtip",
-   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31708788",
-   "source": "jobtech"
-  },
-  {
-   "id": "7501bb599f77",
-   "company": "Hirely AB",
-   "title": "Revisorsassistent",
-   "type": "Junior",
-   "areas": [
-    "Audit"
-   ],
-   "cities": [
-    "Malmö"
-   ],
-   "period": null,
-   "deadline": "2026-12-02",
-   "posted": "2026-11-18",
-   "first_seen": "2026-11-18",
-   "apply_url": "https://meetastudent.com/ledigajobb/revisorassistent-malmo/",
-   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31745591",
-   "source": "jobtech"
-  },
-  {
-   "id": "a3a460eaaf8a",
-   "company": "People of Interim & Finance Sweden AB",
-   "title": "Junior redovisningsekonom till ett snabbväxande och teknikdrivet bolag",
-   "type": "Junior",
-   "areas": [
-    "Finance"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": "2026-12-07",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "apply_url": "https://peopleoffinance.se/jobs/1865-junior-redovisningsekonom-till-ett-snabbvaxande-och-teknikdrivet-bolag/?pnty_src=platsbanken",
-   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31799170",
-   "source": "jobtech"
-  },
   {
    "id": "74c060880e6c",
    "company": "Knowit (incl. Knowit Insight/Experience)",
@@ -170,6 +96,25 @@
    "first_seen": "2026-11-27",
    "apply_url": "https://pnty-apply.ponty-system.se/oio?id=1463&pnty_src=platsbanken",
    "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31783261",
+   "source": "jobtech"
+  },
+  {
+   "id": "c776110c9285",
+   "company": "TNG Group AB",
+   "title": "Junior ESG controller at Postnord, Stockholm",
+   "type": "Junior",
+   "areas": [
+    "Finance"
+   ],
+   "cities": [
+    "Stockholm"
+   ],
+   "period": null,
+   "deadline": "2027-01-01",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "apply_url": "https://tng.zerolime.se/ams/?8c8cf519-489e-4cf4-a998-198531fa5b7e&utm_source=AMS&utm_medium=referral&utm_campaign=projektledare-jobb",
+   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31807585",
    "source": "jobtech"
   },
   {
@@ -361,6 +306,25 @@
    "first_seen": "2026-11-25",
    "apply_url": "https://ledigajobb.bravura.se/jobs/8794014-junior-administrator-till-foretag-inom-logistikbranschen/applications/new?promotion=2312951-arbetsformedlingen",
    "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31777396",
+   "source": "jobtech"
+  },
+  {
+   "id": "880b51b162f9",
+   "company": "Jurek Recruitment & Consulting AB",
+   "title": "Junior Inköpare till försvars- och säkerhetsindustrin",
+   "type": "Junior",
+   "areas": [
+    "Supply chain"
+   ],
+   "cities": [
+    "Stockholm"
+   ],
+   "period": null,
+   "deadline": "2027-05-31",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "apply_url": "https://jobb.jurek.se/jobs/8830551-junior-inkopare-till-forsvars-och-sakerhetsindustrin/applications/new?promotion=2324618-arbetsformedlingen",
+   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31806749",
    "source": "jobtech"
   },
   {
@@ -4140,6 +4104,25 @@
    "source": "linkedin"
   },
   {
+   "id": "fdf7f7861bfc",
+   "company": "Roland Berger",
+   "title": "Junior Consultant (m/f/d)",
+   "type": "Junior",
+   "areas": [
+    "Consulting"
+   ],
+   "cities": [
+    "Stockholm"
+   ],
+   "period": null,
+   "deadline": null,
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "apply_url": "https://jobs.smartrecruiters.com/rolandberger/744000164753380",
+   "ad_url": "https://jobs.smartrecruiters.com/rolandberger/744000164753380",
+   "source": "smartrecruiters"
+  },
+  {
    "id": "1997b11b02fd",
    "company": "Roland Berger",
    "title": "Werkstudent Assistenz (all genders)",
@@ -4311,25 +4294,6 @@
    "source": "smartrecruiters"
   },
   {
-   "id": "1d5490df3940",
-   "company": "Roland Berger",
-   "title": "Junior Consultant (m/f/d)",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2025-02-28",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://jobs.smartrecruiters.com/rolandberger/744000045166998",
-   "ad_url": "https://jobs.smartrecruiters.com/rolandberger/744000045166998",
-   "source": "smartrecruiters"
-  },
-  {
    "id": "081b380fbd3e",
    "company": "Rothschild & Co",
    "title": "Intern Private Clients Central & Eastern Europe; based in Zurich; 80% - 100% (fixed-term 9 – 12 months)",
@@ -4402,27 +4366,6 @@
    "source": "linkedin"
   },
   {
-   "id": "1630b00252f4",
-   "company": "SEB",
-   "title": "Junior Analyst (m/w/d) Investment Banking - Financial Strategy",
-   "type": "Junior",
-   "areas": [
-    "IB",
-    "Strategy",
-    "Finance"
-   ],
-   "cities": [
-    "Frankfurt"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-30",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://jobs.eu.lever.co/seb/9699f5bb-bd75-4b04-9b3e-663d904cbafd/apply",
-   "ad_url": "https://jobs.eu.lever.co/seb/9699f5bb-bd75-4b04-9b3e-663d904cbafd",
-   "source": "lever"
-  },
-  {
    "id": "01839273d22a",
    "company": "SEB",
    "title": "SEB Tech Trainee Programme 2027-28: AI Research Analyst | SEB, Stockholm",
@@ -4456,6 +4399,23 @@
    "first_seen": "2026-11-16",
    "apply_url": "https://jobs.eu.lever.co/seb/7794dc6a-0c5d-4da5-9da3-42137fa12481/apply",
    "ad_url": "https://jobs.eu.lever.co/seb/7794dc6a-0c5d-4da5-9da3-42137fa12481",
+   "source": "lever"
+  },
+  {
+   "id": "62bb06304a53",
+   "company": "SEB",
+   "title": "Working student (m/f/d) FICC Markets - Risk Advisory (Solutions)",
+   "type": "Internship",
+   "areas": [],
+   "cities": [
+    "Frankfurt"
+   ],
+   "period": null,
+   "deadline": null,
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "apply_url": "https://jobs.eu.lever.co/seb/f6dcb908-338d-4db8-ade6-6e10d6171bc4/apply",
+   "ad_url": "https://jobs.eu.lever.co/seb/f6dcb908-338d-4db8-ade6-6e10d6171bc4",
    "source": "lever"
   },
   {
@@ -5030,57 +4990,57 @@
  "sources": [
   {
    "name": "Citi",
-   "ok": true,
-   "count": 33,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Bank of America",
-   "ok": true,
-   "count": 56,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Barclays",
-   "ok": true,
-   "count": 7,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Deutsche Bank",
-   "ok": true,
-   "count": 20,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Rothschild & Co",
-   "ok": true,
-   "count": 6,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Moelis & Company",
-   "ok": true,
-   "count": 5,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "PJT Partners",
-   "ok": true,
-   "count": 7,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Houlihan Lokey",
-   "ok": true,
-   "count": 16,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Alantra",
-   "ok": true,
-   "count": 12,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "ABG Sundal Collier",
@@ -5097,13 +5057,13 @@
   {
    "name": "SEB",
    "ok": true,
-   "count": 156,
+   "count": 149,
    "error": null
   },
   {
    "name": "Swedbank",
    "ok": true,
-   "count": 58,
+   "count": 55,
    "error": null
   },
   {
@@ -5115,19 +5075,19 @@
   {
    "name": "Avanza",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
    "name": "Nordnet",
    "ok": true,
-   "count": 14,
+   "count": 12,
    "error": null
   },
   {
    "name": "SBAB",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "error": null
   },
   {
@@ -5144,27 +5104,27 @@
   },
   {
    "name": "Oliver Wyman",
-   "ok": true,
-   "count": 74,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Roland Berger",
    "ok": true,
-   "count": 208,
+   "count": 210,
    "error": null
   },
   {
    "name": "Strategy& (PwC)",
-   "ok": true,
-   "count": 34,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Accenture (incl. Accenture Strategy, Northstream)",
-   "ok": true,
-   "count": 366,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Implement Consulting Group",
@@ -5187,7 +5147,7 @@
   {
    "name": "Ramboll Management Consulting",
    "ok": true,
-   "count": 943,
+   "count": 952,
    "error": null
   },
   {
@@ -5223,13 +5183,13 @@
   {
    "name": "Applied Value Group",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": null
   },
   {
    "name": "Deloitte Sweden",
    "ok": true,
-   "count": 100,
+   "count": 94,
    "error": null
   },
   {
@@ -5241,7 +5201,7 @@
   {
    "name": "EQT",
    "ok": true,
-   "count": 15,
+   "count": 17,
    "error": null
   },
   {
@@ -5252,9 +5212,9 @@
   },
   {
    "name": "Triton Partners",
-   "ok": true,
-   "count": 6,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Altor",
@@ -5312,27 +5272,27 @@
   },
   {
    "name": "Blackstone",
-   "ok": true,
-   "count": 1,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Blackstone Campus",
-   "ok": true,
-   "count": 8,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Carlyle",
-   "ok": true,
-   "count": 2,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Ardian",
-   "ok": true,
-   "count": 10,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Polestar",
@@ -5354,50 +5314,50 @@
   },
   {
    "name": "ABB",
-   "ok": true,
-   "count": 18,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Sandvik",
-   "ok": true,
-   "count": 4,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Essity",
-   "ok": true,
-   "count": 4,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Husqvarna Group",
-   "ok": true,
-   "count": 1,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Vattenfall",
    "ok": true,
-   "count": 192,
+   "count": 188,
    "error": null
   },
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1687,
+   "count": 1655,
    "error": null
   },
   {
    "name": "Spotify",
    "ok": true,
-   "count": 104,
+   "count": 103,
    "error": null
   },
   {
    "name": "Stegra",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "error": null
   },
   {
@@ -5414,33 +5374,33 @@
   },
   {
    "name": "Maersk",
-   "ok": true,
-   "count": 5,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Equinor",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "AstraZeneca",
-   "ok": true,
-   "count": 1,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Unilever",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Procter & Gamble",
-   "ok": true,
-   "count": 15,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Voi",
@@ -5457,13 +5417,13 @@
   {
    "name": "Trustly",
    "ok": true,
-   "count": 46,
+   "count": 44,
    "error": null
   },
   {
    "name": "JobTech",
    "ok": true,
-   "count": 1688,
+   "count": 1661,
    "error": null
   }
  ],
