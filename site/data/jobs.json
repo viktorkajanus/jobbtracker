@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "jobs": [
   {
    "id": "74c060880e6c",
@@ -42,6 +42,25 @@
    "source": "jobtech"
   },
   {
+   "id": "7df41f84817c",
+   "company": "OIO Väst AB",
+   "title": "Junior Ekonomiassistent till bolag i Ljungskile",
+   "type": "Junior",
+   "areas": [
+    "Finance"
+   ],
+   "cities": [
+    "Gothenburg"
+   ],
+   "period": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "apply_url": "https://pnty-apply.ponty-system.se/oio?id=1463&pnty_src=platsbanken",
+   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31814620",
+   "source": "jobtech"
+  },
+  {
    "id": "555923123ae1",
    "company": "Gazella AB",
    "title": "Junior Redovisningsekonom till BST Brandskyddsteamet",
@@ -58,25 +77,6 @@
    "first_seen": "2026-12-01",
    "apply_url": "https://gazella.se/jobb/junior-redovisningsekonom-till-bst-brandskyddsteamet-073438/",
    "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31801500",
-   "source": "jobtech"
-  },
-  {
-   "id": "33e5cf04bf7e",
-   "company": "OIO Väst AB",
-   "title": "Junior Ekonomiassistent till bolag i Ljungskile",
-   "type": "Junior",
-   "areas": [
-    "Finance"
-   ],
-   "cities": [
-    "Gothenburg"
-   ],
-   "period": null,
-   "deadline": "2027-01-01",
-   "posted": "2026-11-26",
-   "first_seen": "2026-11-27",
-   "apply_url": "https://pnty-apply.ponty-system.se/oio?id=1463&pnty_src=platsbanken",
-   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31783261",
    "source": "jobtech"
   },
   {
@@ -173,6 +173,57 @@
    "apply_url": "https://pages.adway.ai/peab-swerock-swe/21033/malmo-stockholm/peabs-traineeprogram-2027-inom-swerock-mobil-vattenrening?utm_source=ams&utm_medium=adway&utm_campaign=6afb0c8a0e4024657c4dd6a8",
    "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31737603",
    "source": "jobtech"
+  },
+  {
+   "id": "d26473f693da",
+   "company": "Spotify",
+   "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (London)",
+   "type": "Internship",
+   "areas": [],
+   "cities": [
+    "London"
+   ],
+   "period": "Summer 2027",
+   "deadline": "2027-02-04",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-05",
+   "apply_url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply",
+   "ad_url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f",
+   "source": "lever"
+  },
+  {
+   "id": "f0cbde78332e",
+   "company": "Spotify",
+   "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (London)",
+   "type": "Internship",
+   "areas": [],
+   "cities": [
+    "London"
+   ],
+   "period": "Summer 2027",
+   "deadline": "2027-02-04",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-05",
+   "apply_url": "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304/apply",
+   "ad_url": "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304",
+   "source": "lever"
+  },
+  {
+   "id": "ad528b8769ca",
+   "company": "Spotify",
+   "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (Stockholm)",
+   "type": "Internship",
+   "areas": [],
+   "cities": [
+    "Stockholm"
+   ],
+   "period": "Summer 2027",
+   "deadline": "2027-02-04",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-05",
+   "apply_url": "https://jobs.lever.co/spotify/2fa4af32-a782-4a77-b510-206ccf12f8b1/apply",
+   "ad_url": "https://jobs.lever.co/spotify/2fa4af32-a782-4a77-b510-206ccf12f8b1",
+   "source": "lever"
   },
   {
    "id": "4f4ca6828a88",
@@ -2626,25 +2677,6 @@
    "source": "smartrecruiters"
   },
   {
-   "id": "96764790330f",
-   "company": "Deloitte Sweden",
-   "title": "Deloitte Master's Thesis Hub",
-   "type": "Thesis",
-   "areas": [
-    "Audit"
-   ],
-   "cities": [
-    "Copenhagen"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-20",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000156594221",
-   "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000156594221",
-   "source": "smartrecruiters"
-  },
-  {
    "id": "9388c41b20a5",
    "company": "Deutsche Bank",
    "title": "BeNeLux Seasonal 2027 Interns",
@@ -2886,23 +2918,6 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4485117230/",
    "ad_url": "https://www.linkedin.com/jobs/view/4485117230/",
    "source": "linkedin"
-  },
-  {
-   "id": "a06010772b3f",
-   "company": "H&M Group",
-   "title": "Store Manager Trainee – Amsterdam (38 uur)",
-   "type": "Graduate",
-   "areas": [],
-   "cities": [
-    "Amsterdam"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "apply_url": "https://jobs.smartrecruiters.com/HMGroup/744000165003731",
-   "ad_url": "https://jobs.smartrecruiters.com/HMGroup/744000165003731",
-   "source": "smartrecruiters"
   },
   {
    "id": "8e50b42fd140",
@@ -5095,13 +5110,13 @@
   {
    "name": "SEB",
    "ok": true,
-   "count": 147,
+   "count": 139,
    "error": null
   },
   {
    "name": "Swedbank",
    "ok": true,
-   "count": 56,
+   "count": 52,
    "error": null
   },
   {
@@ -5119,7 +5134,7 @@
   {
    "name": "Nordnet",
    "ok": true,
-   "count": 12,
+   "count": 11,
    "error": null
   },
   {
@@ -5137,7 +5152,7 @@
   {
    "name": "Skandia",
    "ok": true,
-   "count": 25,
+   "count": 24,
    "error": null
   },
   {
@@ -5167,13 +5182,13 @@
   {
    "name": "Implement Consulting Group",
    "ok": true,
-   "count": 62,
+   "count": 63,
    "error": null
   },
   {
    "name": "PA Consulting",
    "ok": true,
-   "count": 189,
+   "count": 187,
    "error": null
   },
   {
@@ -5185,7 +5200,7 @@
   {
    "name": "Ramboll Management Consulting",
    "ok": true,
-   "count": 946,
+   "count": 942,
    "error": null
   },
   {
@@ -5209,7 +5224,7 @@
   {
    "name": "Optilon",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": null
   },
   {
@@ -5227,7 +5242,7 @@
   {
    "name": "Deloitte Sweden",
    "ok": true,
-   "count": 99,
+   "count": 93,
    "error": null
   },
   {
@@ -5287,7 +5302,7 @@
   {
    "name": "Investment AB Latour",
    "ok": true,
-   "count": 57,
+   "count": 59,
    "error": null
   },
   {
@@ -5299,7 +5314,7 @@
   {
    "name": "Volati",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
@@ -5335,7 +5350,7 @@
   {
    "name": "Polestar",
    "ok": true,
-   "count": 16,
+   "count": 15,
    "error": null
   },
   {
@@ -5377,25 +5392,25 @@
   {
    "name": "Vattenfall",
    "ok": true,
-   "count": 189,
+   "count": 194,
    "error": null
   },
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1627,
+   "count": 1619,
    "error": null
   },
   {
    "name": "Spotify",
    "ok": true,
-   "count": 106,
+   "count": 110,
    "error": null
   },
   {
    "name": "Stegra",
    "ok": true,
-   "count": 20,
+   "count": 22,
    "error": null
   },
   {
@@ -5443,7 +5458,7 @@
   {
    "name": "Voi",
    "ok": true,
-   "count": 90,
+   "count": 89,
    "error": null
   },
   {
@@ -5461,7 +5476,7 @@
   {
    "name": "JobTech",
    "ok": true,
-   "count": 1667,
+   "count": 1688,
    "error": null
   }
  ],
