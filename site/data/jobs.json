@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "jobs": [
   {
    "id": "74c060880e6c",
@@ -5116,7 +5116,7 @@
   {
    "name": "Swedbank",
    "ok": true,
-   "count": 52,
+   "count": 51,
    "error": null
   },
   {
@@ -5200,7 +5200,7 @@
   {
    "name": "Ramboll Management Consulting",
    "ok": true,
-   "count": 942,
+   "count": 937,
    "error": null
   },
   {
@@ -5242,7 +5242,7 @@
   {
    "name": "Deloitte Sweden",
    "ok": true,
-   "count": 93,
+   "count": 91,
    "error": null
   },
   {
@@ -5392,13 +5392,13 @@
   {
    "name": "Vattenfall",
    "ok": true,
-   "count": 194,
+   "count": 193,
    "error": null
   },
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1619,
+   "count": 1598,
    "error": null
   },
   {
@@ -5410,7 +5410,7 @@
   {
    "name": "Stegra",
    "ok": true,
-   "count": 22,
+   "count": 21,
    "error": null
   },
   {
@@ -5476,7 +5476,7 @@
   {
    "name": "JobTech",
    "ok": true,
-   "count": 1688,
+   "count": 1672,
    "error": null
   }
  ],
