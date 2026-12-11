@@ -1,26 +1,6 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "jobs": [
-  {
-   "id": "74c060880e6c",
-   "company": "Knowit (incl. Knowit Insight/Experience)",
-   "title": "Junior konsult inom försvarssektorn (Nyutexaminerad 2027)",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm",
-    "Gothenburg"
-   ],
-   "period": "Summer 2027",
-   "deadline": "2026-12-11",
-   "posted": "2026-10-13",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://careersweden.knowit.se/jobs/8541359-junior-konsult-inom-forsvarssektorn-nyutexaminerad-2027",
-   "ad_url": "https://careersweden.knowit.se/jobs/8541359-junior-konsult-inom-forsvarssektorn-nyutexaminerad-2027",
-   "source": "teamtailor"
-  },
   {
    "id": "524b371be970",
    "company": "Försvarets Materielverk",
@@ -2338,6 +2318,23 @@
    "source": "linkedin"
   },
   {
+   "id": "899c9387ca3a",
+   "company": "Deloitte",
+   "title": "Juniora Analysts till Deloitte Digital (Stockholm) - Jan 2027",
+   "type": "Junior",
+   "areas": [],
+   "cities": [
+    "Stockholm"
+   ],
+   "period": "Start Jan 2027",
+   "deadline": null,
+   "posted": "2026-11-04",
+   "first_seen": "2026-11-07",
+   "apply_url": "https://www.linkedin.com/jobs/view/4487229818/",
+   "ad_url": "https://www.linkedin.com/jobs/view/4487229818/",
+   "source": "linkedin"
+  },
+  {
    "id": "0940e7f2da96",
    "company": "Deloitte",
    "title": "Juniora Analysts till Enterprise Technology & Performance (Stockholm) - Aug 2027",
@@ -2506,25 +2503,6 @@
    "first_seen": "2026-11-30",
    "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000164249249",
    "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000164249249",
-   "source": "smartrecruiters"
-  },
-  {
-   "id": "0a5f43ea8d89",
-   "company": "Deloitte Sweden",
-   "title": "Juniora Analysts till Deloitte Digital (Stockholm) - Jan 2027",
-   "type": "Junior",
-   "areas": [
-    "Audit"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": "Start Jan 2027",
-   "deadline": null,
-   "posted": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "apply_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000164249538",
-   "ad_url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000164249538",
    "source": "smartrecruiters"
   },
   {
@@ -5061,13 +5039,13 @@
   {
    "name": "SEB",
    "ok": true,
-   "count": 150,
+   "count": 139,
    "error": null
   },
   {
    "name": "Swedbank",
    "ok": true,
-   "count": 65,
+   "count": 68,
    "error": null
   },
   {
@@ -5085,13 +5063,13 @@
   {
    "name": "Nordnet",
    "ok": true,
-   "count": 12,
+   "count": 13,
    "error": null
   },
   {
    "name": "SBAB",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "error": null
   },
   {
@@ -5115,7 +5093,7 @@
   {
    "name": "Roland Berger",
    "ok": true,
-   "count": 214,
+   "count": 216,
    "error": null
   },
   {
@@ -5139,7 +5117,7 @@
   {
    "name": "PA Consulting",
    "ok": true,
-   "count": 180,
+   "count": 178,
    "error": null
   },
   {
@@ -5151,7 +5129,7 @@
   {
    "name": "Ramboll Management Consulting",
    "ok": true,
-   "count": 1031,
+   "count": 1053,
    "error": null
   },
   {
@@ -5193,19 +5171,19 @@
   {
    "name": "Deloitte Sweden",
    "ok": true,
-   "count": 95,
+   "count": 99,
    "error": null
   },
   {
    "name": "Grant Thornton Sweden",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "error": null
   },
   {
    "name": "EQT",
    "ok": true,
-   "count": 18,
+   "count": 19,
    "error": null
   },
   {
@@ -5235,7 +5213,7 @@
   {
    "name": "CapMan",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
@@ -5253,7 +5231,7 @@
   {
    "name": "Investment AB Latour",
    "ok": true,
-   "count": 59,
+   "count": 61,
    "error": null
   },
   {
@@ -5301,7 +5279,7 @@
   {
    "name": "Polestar",
    "ok": true,
-   "count": 13,
+   "count": 14,
    "error": null
   },
   {
@@ -5343,13 +5321,13 @@
   {
    "name": "Vattenfall",
    "ok": true,
-   "count": 194,
+   "count": 212,
    "error": null
   },
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1510,
+   "count": 1471,
    "error": null
   },
   {
@@ -5409,25 +5387,25 @@
   {
    "name": "Voi",
    "ok": true,
-   "count": 93,
+   "count": 88,
    "error": null
   },
   {
    "name": "Kry",
    "ok": true,
-   "count": 54,
+   "count": 53,
    "error": null
   },
   {
    "name": "Trustly",
    "ok": true,
-   "count": 44,
+   "count": 45,
    "error": null
   },
   {
    "name": "JobTech",
    "ok": true,
-   "count": 1695,
+   "count": 1733,
    "error": null
   }
  ],
