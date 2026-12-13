@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "jobs": [
   {
    "id": "524b371be970",
@@ -5129,7 +5129,7 @@
   {
    "name": "Ramboll Management Consulting",
    "ok": true,
-   "count": 1041,
+   "count": 1040,
    "error": null
   },
   {
@@ -5327,7 +5327,7 @@
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1468,
+   "count": 1452,
    "error": null
   },
   {
@@ -5405,7 +5405,7 @@
   {
    "name": "JobTech",
    "ok": true,
-   "count": 1685,
+   "count": 1677,
    "error": null
   }
  ],
