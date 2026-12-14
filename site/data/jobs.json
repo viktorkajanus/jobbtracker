@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "jobs": [
   {
    "id": "524b371be970",
@@ -4048,25 +4048,6 @@
    "source": "smartrecruiters"
   },
   {
-   "id": "bc9b3ce6e2dd",
-   "company": "Ramboll Management Consulting",
-   "title": "We are looking for Visual Artist interns for our studio",
-   "type": "Internship",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Copenhagen"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-12",
-   "first_seen": "2026-11-12",
-   "apply_url": "https://jobs.smartrecruiters.com/Ramboll3/744000161263159",
-   "ad_url": "https://jobs.smartrecruiters.com/Ramboll3/744000161263159",
-   "source": "smartrecruiters"
-  },
-  {
    "id": "ae545659b03d",
    "company": "Rasulson Consulting AB",
    "title": "Data Business Analyst",
@@ -5033,37 +5014,37 @@
   {
    "name": "Pareto Securities",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": null
   },
   {
    "name": "SEB",
    "ok": true,
-   "count": 126,
+   "count": 136,
    "error": null
   },
   {
    "name": "Swedbank",
    "ok": true,
-   "count": 63,
+   "count": 61,
    "error": null
   },
   {
    "name": "Mangold Fondkommission",
    "ok": true,
-   "count": 4,
+   "count": 6,
    "error": null
   },
   {
    "name": "Avanza",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
    "name": "Nordnet",
    "ok": true,
-   "count": 13,
+   "count": 15,
    "error": null
   },
   {
@@ -5093,7 +5074,7 @@
   {
    "name": "Roland Berger",
    "ok": true,
-   "count": 216,
+   "count": 215,
    "error": null
   },
   {
@@ -5117,7 +5098,7 @@
   {
    "name": "PA Consulting",
    "ok": true,
-   "count": 178,
+   "count": 170,
    "error": null
   },
   {
@@ -5129,7 +5110,7 @@
   {
    "name": "Ramboll Management Consulting",
    "ok": true,
-   "count": 1040,
+   "count": 1044,
    "error": null
   },
   {
@@ -5147,7 +5128,7 @@
   {
    "name": "Centigo",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "error": null
   },
   {
@@ -5171,7 +5152,7 @@
   {
    "name": "Deloitte Sweden",
    "ok": true,
-   "count": 98,
+   "count": 96,
    "error": null
   },
   {
@@ -5219,7 +5200,7 @@
   {
    "name": "Creandum",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
@@ -5231,7 +5212,7 @@
   {
    "name": "Investment AB Latour",
    "ok": true,
-   "count": 61,
+   "count": 59,
    "error": null
   },
   {
@@ -5321,13 +5302,13 @@
   {
    "name": "Vattenfall",
    "ok": true,
-   "count": 205,
+   "count": 206,
    "error": null
   },
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1452,
+   "count": 1436,
    "error": null
   },
   {
@@ -5339,7 +5320,7 @@
   {
    "name": "Stegra",
    "ok": true,
-   "count": 19,
+   "count": 18,
    "error": null
   },
   {
@@ -5387,7 +5368,7 @@
   {
    "name": "Voi",
    "ok": true,
-   "count": 88,
+   "count": 90,
    "error": null
   },
   {
@@ -5405,7 +5386,7 @@
   {
    "name": "JobTech",
    "ok": true,
-   "count": 1677,
+   "count": 1710,
    "error": null
   }
  ],
