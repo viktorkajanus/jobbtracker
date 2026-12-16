@@ -213,6 +213,25 @@
    "source": "jobtech"
   },
   {
+   "id": "065679e65fa4",
+   "company": "Capima AB",
+   "title": "Trainee / Junior rådgivare till Finansbranschen",
+   "type": "Graduate",
+   "areas": [
+    "Finance"
+   ],
+   "cities": [
+    "Gothenburg"
+   ],
+   "period": "Spring 2027",
+   "deadline": "2027-01-29",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-16",
+   "apply_url": "https://arbetsformedlingen.se/platsbanken/annonser/31829884",
+   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31829884",
+   "source": "jobtech"
+  },
+  {
    "id": "1abb679cf27f",
    "company": "Friday Väst AB",
    "title": "Junior Product Data Analyst/Engineer",
@@ -4050,6 +4069,25 @@
    "source": "linkedin"
   },
   {
+   "id": "8c8af0207974",
+   "company": "Ramboll Management Consulting",
+   "title": "Graduate Consultant – Wind Advisory 2027",
+   "type": "Graduate",
+   "areas": [
+    "Consulting"
+   ],
+   "cities": [
+    "London"
+   ],
+   "period": "2027",
+   "deadline": null,
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "apply_url": "https://jobs.smartrecruiters.com/Ramboll3/744000167414689",
+   "ad_url": "https://jobs.smartrecruiters.com/Ramboll3/744000167414689",
+   "source": "smartrecruiters"
+  },
+  {
    "id": "8cfd952057ea",
    "company": "Ramboll Management Consulting",
    "title": "Praktikplats som en del av din YH-utbildning inom järnväg",
@@ -5054,19 +5092,19 @@
   {
    "name": "Pareto Securities",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": null
   },
   {
    "name": "SEB",
    "ok": true,
-   "count": 126,
+   "count": 128,
    "error": null
   },
   {
    "name": "Swedbank",
    "ok": true,
-   "count": 61,
+   "count": 62,
    "error": null
   },
   {
@@ -5078,7 +5116,7 @@
   {
    "name": "Avanza",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": null
   },
   {
@@ -5114,7 +5152,7 @@
   {
    "name": "Roland Berger",
    "ok": true,
-   "count": 212,
+   "count": 211,
    "error": null
   },
   {
@@ -5132,13 +5170,13 @@
   {
    "name": "Implement Consulting Group",
    "ok": true,
-   "count": 60,
+   "count": 58,
    "error": null
   },
   {
    "name": "PA Consulting",
    "ok": true,
-   "count": 165,
+   "count": 169,
    "error": null
   },
   {
@@ -5150,7 +5188,7 @@
   {
    "name": "Ramboll Management Consulting",
    "ok": true,
-   "count": 1043,
+   "count": 1056,
    "error": null
   },
   {
@@ -5192,7 +5230,7 @@
   {
    "name": "Deloitte Sweden",
    "ok": true,
-   "count": 97,
+   "count": 108,
    "error": null
   },
   {
@@ -5252,7 +5290,7 @@
   {
    "name": "Investment AB Latour",
    "ok": true,
-   "count": 58,
+   "count": 57,
    "error": null
   },
   {
@@ -5264,7 +5302,7 @@
   {
    "name": "Volati",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "error": null
   },
   {
@@ -5342,13 +5380,13 @@
   {
    "name": "Vattenfall",
    "ok": true,
-   "count": 225,
+   "count": 248,
    "error": null
   },
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1420,
+   "count": 1415,
    "error": null
   },
   {
@@ -5408,7 +5446,7 @@
   {
    "name": "Voi",
    "ok": true,
-   "count": 90,
+   "count": 89,
    "error": null
   },
   {
@@ -5426,7 +5464,7 @@
   {
    "name": "JobTech",
    "ok": true,
-   "count": 1714,
+   "count": 1771,
    "error": null
   }
  ],
