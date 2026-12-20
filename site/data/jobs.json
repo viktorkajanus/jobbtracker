@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "jobs": [
   {
    "id": "524b371be970",
@@ -5247,7 +5247,7 @@
   {
    "name": "Ramboll Management Consulting",
    "ok": true,
-   "count": 1085,
+   "count": 1087,
    "error": null
   },
   {
@@ -5276,9 +5276,9 @@
   },
   {
    "name": "Influence AB",
-   "ok": true,
-   "count": 4,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "Applied Value Group",
@@ -5439,13 +5439,13 @@
   {
    "name": "Vattenfall",
    "ok": true,
-   "count": 317,
+   "count": 311,
    "error": null
   },
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1399,
+   "count": 1391,
    "error": null
   },
   {
@@ -5457,7 +5457,7 @@
   {
    "name": "Stegra",
    "ok": true,
-   "count": 18,
+   "count": 17,
    "error": null
   },
   {
@@ -5523,7 +5523,7 @@
   {
    "name": "JobTech",
    "ok": true,
-   "count": 1884,
+   "count": 1865,
    "error": null
   }
  ],
