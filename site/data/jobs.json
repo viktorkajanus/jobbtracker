@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "jobs": [
   {
    "id": "a5b0e3fc88dc",
@@ -269,6 +269,25 @@
    "source": "jobtech"
   },
   {
+   "id": "4d0033105bbc",
+   "company": "Randstad AB",
+   "title": "Junior redovisningsekonom",
+   "type": "Junior",
+   "areas": [
+    "Finance"
+   ],
+   "cities": [
+    "Gothenburg"
+   ],
+   "period": null,
+   "deadline": "2027-01-22",
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "apply_url": "https://randstad.se/job-redirect/91cbd950-667a-4aa7-a857-63e21cbae409",
+   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31896577",
+   "source": "jobtech"
+  },
+  {
    "id": "065679e65fa4",
    "company": "Capima AB",
    "title": "Trainee / Junior rådgivare till Finansbranschen",
@@ -285,25 +304,6 @@
    "first_seen": "2026-12-16",
    "apply_url": "https://arbetsformedlingen.se/platsbanken/annonser/31829884",
    "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31829884",
-   "source": "jobtech"
-  },
-  {
-   "id": "1abb679cf27f",
-   "company": "Friday Väst AB",
-   "title": "Junior Product Data Analyst/Engineer",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Malmö"
-   ],
-   "period": null,
-   "deadline": "2027-01-31",
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-16",
-   "apply_url": "https://pnty-apply.ponty-system.se/friday?id=5568&pnty_src=platsbanken",
-   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31852851",
    "source": "jobtech"
   },
   {
@@ -364,6 +364,25 @@
    "first_seen": "2026-12-19",
    "apply_url": "https://easyapply.jobs/r/ZKz36LZ27OAI7Z15VIHx",
    "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31873418",
+   "source": "jobtech"
+  },
+  {
+   "id": "899fb22141e8",
+   "company": "OIO Väst AB",
+   "title": "Junior redovisningsekonom till riktigt roligt företag!",
+   "type": "Junior",
+   "areas": [
+    "Finance"
+   ],
+   "cities": [
+    "Stockholm"
+   ],
+   "period": null,
+   "deadline": "2027-02-28",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "apply_url": "https://pnty-apply.ponty-system.se/oio?id=1524&pnty_src=platsbanken",
+   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31893813",
    "source": "jobtech"
   },
   {
@@ -480,25 +499,6 @@
    "first_seen": "2026-12-16",
    "apply_url": "https://www.swaysourcing.com/jobs/8888405-junior-controller-med-fokus-pa-ai-och-bi-stockholm-linkoping/applications/new?promotion=2344306-arbetsformedlingen",
    "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31854163",
-   "source": "jobtech"
-  },
-  {
-   "id": "97ccb26156a9",
-   "company": "Sway Sourcing Sweden Aktiebolag",
-   "title": "Junior Governance & Compliance-konsult – Stockholm",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": "2027-06-15",
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "apply_url": "https://www.swaysourcing.com/jobs/8902242-junior-governance-compliance-konsult-stockholm/applications/new?promotion=2348348-arbetsformedlingen",
-   "ad_url": "https://arbetsformedlingen.se/platsbanken/annonser/31865185",
    "source": "jobtech"
   },
   {
@@ -656,43 +656,6 @@
    "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Products-Working-Internship_R00367736/apply",
    "ad_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Products-Working-Internship_R00367736",
    "source": "workday"
-  },
-  {
-   "id": "26c5a90824ff",
-   "company": "3Search",
-   "title": "Solutions Consultant - Data & Analytics",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-17",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4475668003/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4475668003/",
-   "source": "linkedin"
-  },
-  {
-   "id": "83e1326ddd87",
-   "company": "Academic Work",
-   "title": "Analyst for a global company",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=83be80aa945da313",
-   "ad_url": "https://se.indeed.com/viewjob?jk=83be80aa945da313",
-   "source": "indeed"
   },
   {
    "id": "66232660bfb9",
@@ -1062,100 +1025,6 @@
    "source": "workday"
   },
   {
-   "id": "124051328ef5",
-   "company": "Accenture Nordics",
-   "title": "Graduate & Junior Strategy Professionals",
-   "type": "Graduate",
-   "areas": [
-    "Strategy"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-17",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4477288655/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4477288655/",
-   "source": "linkedin"
-  },
-  {
-   "id": "4e7835cf18cd",
-   "company": "Accenture Nordics",
-   "title": "Graduate & Junior AI & Data Professionals",
-   "type": "Graduate",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-17",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4477297298/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4477297298/",
-   "source": "linkedin"
-  },
-  {
-   "id": "b9606481ccec",
-   "company": "Accenture Nordics",
-   "title": "Technology Strategy Consultant",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Strategy"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-17",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4477285761/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4477285761/",
-   "source": "linkedin"
-  },
-  {
-   "id": "0c4612a8c494",
-   "company": "Accenture Nordics",
-   "title": "Graduate & Junior Consulting Professionals",
-   "type": "Graduate",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-17",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4477291471/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4477291471/",
-   "source": "linkedin"
-  },
-  {
-   "id": "5c38438856f3",
-   "company": "Advisense",
-   "title": "Quantitative Risk Consultant",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-08-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4446329300/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4446329300/",
-   "source": "linkedin"
-  },
-  {
    "id": "79a4f796bc7c",
    "company": "Alantra",
    "title": "Investment Banking, Q2 2026 M&A Intern (Frankfurt, Germany)",
@@ -1273,80 +1142,6 @@
    "apply_url": "https://alantra.wd3.myworkdayjobs.com/alantra/job/Germany---Frankfurt/Investment-Banking--M-A-Junior-Analyst_JR495/apply",
    "ad_url": "https://alantra.wd3.myworkdayjobs.com/alantra/job/Germany---Frankfurt/Investment-Banking--M-A-Junior-Analyst_JR495",
    "source": "workday"
-  },
-  {
-   "id": "290ca7058527",
-   "company": "Alfa Laval",
-   "title": "Price Management Analyst",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4481524407/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4481524407/",
-   "source": "linkedin"
-  },
-  {
-   "id": "626eab201de3",
-   "company": "Analysys Mason",
-   "title": "Associate Consultant, September 2027",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": "Start Sep 2027",
-   "deadline": null,
-   "posted": "2026-11-03",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4486833574/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4486833574/",
-   "source": "linkedin"
-  },
-  {
-   "id": "ca94ff0934dd",
-   "company": "Applied Value",
-   "title": "Consultant / Senior Consultant (Stockholm)",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=fae89467219c2c70",
-   "ad_url": "https://se.indeed.com/viewjob?jk=fae89467219c2c70",
-   "source": "indeed"
-  },
-  {
-   "id": "849e84fcc32d",
-   "company": "Aqilea",
-   "title": "Business Analyst",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-02",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4485735789/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4485735789/",
-   "source": "linkedin"
   },
   {
    "id": "7a7d4f40ee37",
@@ -1521,65 +1316,6 @@
    "source": "workday"
   },
   {
-   "id": "084876223067",
-   "company": "Avanti",
-   "title": "Management Consultant - IT Advisory",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=0315a9f7f769b851",
-   "ad_url": "https://se.indeed.com/viewjob?jk=0315a9f7f769b851",
-   "source": "indeed"
-  },
-  {
-   "id": "9994755ddf8d",
-   "company": "Avanti Corporate Development",
-   "title": "Management Consultant – Financial Services Strategy & Transformation",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Strategy",
-    "Finance"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-07-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4438060677/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4438060677/",
-   "source": "linkedin"
-  },
-  {
-   "id": "d2e2059dd308",
-   "company": "Bankomat AB",
-   "title": "Data Business Analyst",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4485294976/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4485294976/",
-   "source": "linkedin"
-  },
-  {
    "id": "a5241af78151",
    "company": "Barclays",
    "title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Frankfurt",
@@ -1694,137 +1430,6 @@
    "source": "workday"
   },
   {
-   "id": "f266ee382734",
-   "company": "BearingPoint",
-   "title": "Management Consultant - Data & Analytics",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4309270484/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4309270484/",
-   "source": "linkedin"
-  },
-  {
-   "id": "16383d1b3c4b",
-   "company": "BearingPoint",
-   "title": "Management Consultant to our Strategy and Operations team at BearingPoint",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Strategy"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4308730934/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4308730934/",
-   "source": "linkedin"
-  },
-  {
-   "id": "8ec57c43019e",
-   "company": "BearingPoint",
-   "title": "Technology Management Consultant",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4313863691/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4313863691/",
-   "source": "linkedin"
-  },
-  {
-   "id": "1e1b241ee1fa",
-   "company": "BearingPoint",
-   "title": "Finance Transformation Management Consultant",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Strategy",
-    "Finance"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4313874587/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4313874587/",
-   "source": "linkedin"
-  },
-  {
-   "id": "dd70e60e3125",
-   "company": "BlackRock",
-   "title": "Graduate Analyst",
-   "type": "Graduate",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4469324876/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4469324876/",
-   "source": "linkedin"
-  },
-  {
-   "id": "6956bb270150",
-   "company": "BlackRock",
-   "title": "2027 Full-Time Analyst Program - EMEA",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": "2027",
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4441457873/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4441457873/",
-   "source": "linkedin"
-  },
-  {
-   "id": "8e59400fbffd",
-   "company": "BlackRock",
-   "title": "2027 Client and Product Graduate Rotational Program - EMEA",
-   "type": "Graduate",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": "2027",
-   "deadline": null,
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4471469268/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4471469268/",
-   "source": "linkedin"
-  },
-  {
    "id": "e8ae10f97e70",
    "company": "Blackstone Campus",
    "title": "2027 Blackstone Strategic Partners Off Cycle Intern (London)",
@@ -1884,196 +1489,6 @@
    "source": "workday"
   },
   {
-   "id": "cfe93ba4180c",
-   "company": "Bonzer",
-   "title": "Junior Consultant",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-17",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4477365970/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4477365970/",
-   "source": "linkedin"
-  },
-  {
-   "id": "46a21b2b41b6",
-   "company": "Boston Consulting Group (BCG)",
-   "title": "C – Generalist – NOR",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4482954415/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4482954415/",
-   "source": "linkedin"
-  },
-  {
-   "id": "df984300ce9a",
-   "company": "CAG Clara Financial Consulting",
-   "title": "Business Analyst till Clara Financial Consulting",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Analytics",
-    "Finance"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=ff4f6f729965fa2f",
-   "ad_url": "https://se.indeed.com/viewjob?jk=ff4f6f729965fa2f",
-   "source": "indeed"
-  },
-  {
-   "id": "06aec9fc961c",
-   "company": "CAG MER Consulting",
-   "title": "Agil ledare inom Data and Analytics",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=87ba40c89088a038",
-   "ad_url": "https://se.indeed.com/viewjob?jk=87ba40c89088a038",
-   "source": "indeed"
-  },
-  {
-   "id": "877d62f4dd47",
-   "company": "Capgemini",
-   "title": "Business Analyst ServiceNow",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-09-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4459873122/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4459873122/",
-   "source": "linkedin"
-  },
-  {
-   "id": "1b49fa34d544",
-   "company": "Capgemini Engineering",
-   "title": "Business Analyst (Pharma)",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Gothenburg"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-06-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4407438739/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4407438739/",
-   "source": "linkedin"
-  },
-  {
-   "id": "67f49c204c0c",
-   "company": "Capgemini Invent",
-   "title": "Management consultant- Graduate/ Early Career Professional, Data & AI",
-   "type": "Graduate",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4461122464/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4461122464/",
-   "source": "linkedin"
-  },
-  {
-   "id": "26fa3d062122",
-   "company": "Capgemini Invent",
-   "title": "Management consultant- Graduate/ Early Career Professional",
-   "type": "Graduate",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4461124424/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4461124424/",
-   "source": "linkedin"
-  },
-  {
-   "id": "0960f5140a26",
-   "company": "Capgemini Invent",
-   "title": "Management consultant- Graduate/ Early Career Professional, Data & AI",
-   "type": "Graduate",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Gothenburg"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4461140311/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4461140311/",
-   "source": "linkedin"
-  },
-  {
-   "id": "ee4d69d9f299",
-   "company": "Capgemini Invent",
-   "title": "Management consultant- Graduate/ Early Career Professional",
-   "type": "Graduate",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Gothenburg"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4461125440/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4461125440/",
-   "source": "linkedin"
-  },
-  {
    "id": "a91e92504606",
    "company": "Carlyle",
    "title": "Intern - CETP Benelux",
@@ -2091,82 +1506,6 @@
    "apply_url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle/job/London-United-Kingdom/Intern---CETP-Benelux_R-00390-1/apply",
    "ad_url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle/job/London-United-Kingdom/Intern---CETP-Benelux_R-00390-1",
    "source": "workday"
-  },
-  {
-   "id": "f3ed35b4c1b4",
-   "company": "Centigo",
-   "title": "Managementkonsult – Supply Chain & Assortment",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Supply chain"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4470431843/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4470431843/",
-   "source": "linkedin"
-  },
-  {
-   "id": "e535e57d3aec",
-   "company": "Centigo",
-   "title": "Managementkonsult – Product & Tech",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=9aaf560d7091f4ee",
-   "ad_url": "https://se.indeed.com/viewjob?jk=9aaf560d7091f4ee",
-   "source": "indeed"
-  },
-  {
-   "id": "b899232a373e",
-   "company": "Cidestra",
-   "title": "Management Consultant - Financial Services",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Finance"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4437261736/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4437261736/",
-   "source": "linkedin"
-  },
-  {
-   "id": "338ef073785a",
-   "company": "Circulate",
-   "title": "Fundraising & CEO intern",
-   "type": "Internship",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=94591b64526bf81e",
-   "ad_url": "https://se.indeed.com/viewjob?jk=94591b64526bf81e",
-   "source": "indeed"
   },
   {
    "id": "5e2fc5c2f974",
@@ -2495,173 +1834,6 @@
    "source": "workday"
   },
   {
-   "id": "0694de34c88f",
-   "company": "Citi",
-   "title": "Banking, Commercial Banking, Full Time Analyst, Stockholm - Sweden 2027",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": "2027",
-   "deadline": null,
-   "posted": "2026-11-06",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4486912658/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4486912658/",
-   "source": "linkedin"
-  },
-  {
-   "id": "ca9a1da4a528",
-   "company": "Citi",
-   "title": "Banking, Investment Banking, Full Time Analyst, Stockholm – Sweden 2027",
-   "type": "Junior",
-   "areas": [
-    "IB"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": "2027",
-   "deadline": null,
-   "posted": "2026-11-06",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4486918588/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4486918588/",
-   "source": "linkedin"
-  },
-  {
-   "id": "998d5123c0eb",
-   "company": "Cognizant",
-   "title": "Technical Business Analyst",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4469472094/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4469472094/",
-   "source": "linkedin"
-  },
-  {
-   "id": "74ea5aff0cff",
-   "company": "Custodia Consulting",
-   "title": "Business Analyst – Digitalisering, Data & Analytics",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-09-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4462311582/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4462311582/",
-   "source": "linkedin"
-  },
-  {
-   "id": "34f2c0a7bc43",
-   "company": "Deloitte",
-   "title": "Juniora Analysts till Operations Transformation, Engineering, AI & Data (Stockholm) – Jan 2027",
-   "type": "Junior",
-   "areas": [
-    "Strategy"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": "Start Jan 2027",
-   "deadline": null,
-   "posted": "2026-10-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4481596760/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4481596760/",
-   "source": "linkedin"
-  },
-  {
-   "id": "899c9387ca3a",
-   "company": "Deloitte",
-   "title": "Juniora Analysts till Deloitte Digital (Stockholm) - Jan 2027",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": "Start Jan 2027",
-   "deadline": null,
-   "posted": "2026-11-04",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4487229818/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4487229818/",
-   "source": "linkedin"
-  },
-  {
-   "id": "0940e7f2da96",
-   "company": "Deloitte",
-   "title": "Juniora Analysts till Enterprise Technology & Performance (Stockholm) - Aug 2027",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": "Start Aug 2027",
-   "deadline": null,
-   "posted": "2026-10-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4481589685/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4481589685/",
-   "source": "linkedin"
-  },
-  {
-   "id": "02694572e543",
-   "company": "Deloitte",
-   "title": "Consultant & Senior Consultant | Strategy Consulting at Monitor Deloitte | Stockholm",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Strategy"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4465630862/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4465630862/",
-   "source": "linkedin"
-  },
-  {
-   "id": "6c99e379cebc",
-   "company": "Deloitte",
-   "title": "Junior Consultant to M&A Transaction Services (Malmö) - Aug 2027",
-   "type": "Junior",
-   "areas": [
-    "M&A",
-    "Consulting"
-   ],
-   "cities": [
-    "Malmö"
-   ],
-   "period": "Start Aug 2027",
-   "deadline": null,
-   "posted": "2026-10-17",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4480367908/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4480367908/",
-   "source": "linkedin"
-  },
-  {
    "id": "0aba82e93b39",
    "company": "Deloitte Sweden",
    "title": "Juniora konsulter till Tax Transformation Consulting hos Tax & Legal (Stockholm) 2027",
@@ -2953,42 +2125,6 @@
    "source": "workday"
   },
   {
-   "id": "bcae32c78467",
-   "company": "EFESO Consulting AB",
-   "title": "Data Scientist Intern (Industrial AI)",
-   "type": "Internship",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=d72b38db4d8ee5df",
-   "ad_url": "https://se.indeed.com/viewjob?jk=d72b38db4d8ee5df",
-   "source": "indeed"
-  },
-  {
-   "id": "a39d351c860e",
-   "company": "EFESO Consulting AB",
-   "title": "Data Scientist, Industrial AI & Advanced Analytics",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=fa739e06df633fc3",
-   "ad_url": "https://se.indeed.com/viewjob?jk=fa739e06df633fc3",
-   "source": "indeed"
-  },
-  {
    "id": "cea9d8560bbd",
    "company": "EQT",
    "title": "Investment Intern – Life Sciences - Dementia Team - Amsterdam",
@@ -3006,116 +2142,6 @@
    "apply_url": "https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4934419101",
    "ad_url": "https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4934419101",
    "source": "greenhouse"
-  },
-  {
-   "id": "574aa6c026c9",
-   "company": "EY",
-   "title": "Kvantitativ konsult Quantitative Intelligence | Financial Services | Stockholm",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Finance"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-03",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4476053236/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4476053236/",
-   "source": "linkedin"
-  },
-  {
-   "id": "03e11aa815e1",
-   "company": "EY",
-   "title": "Juniora konsulter CFO Advisory | Assurance | Stockholm",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Audit"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-17",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4479330720/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4479330720/",
-   "source": "linkedin"
-  },
-  {
-   "id": "20f8f196a8ed",
-   "company": "Ericsson",
-   "title": "Real Estate Portfolio Project Manager | Early Career Program",
-   "type": "Graduate",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=0f266f5e1233e904",
-   "ad_url": "https://se.indeed.com/viewjob?jk=0f266f5e1233e904",
-   "source": "indeed"
-  },
-  {
-   "id": "368ec0cf7db3",
-   "company": "Gilion",
-   "title": "Junior Analyst",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-03",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4486071055/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4486071055/",
-   "source": "linkedin"
-  },
-  {
-   "id": "b0d285d07f8c",
-   "company": "Grant Thornton Sweden",
-   "title": "Associate | Transaction Advisory Services",
-   "type": "Junior",
-   "areas": [
-    "M&A"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4485117230/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4485117230/",
-   "source": "linkedin"
-  },
-  {
-   "id": "8e50b42fd140",
-   "company": "Hines",
-   "title": "Analyst",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4482884829/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4482884829/",
-   "source": "linkedin"
   },
   {
    "id": "e2435b381a4a",
@@ -3176,414 +2202,6 @@
    "source": "workday"
   },
   {
-   "id": "76dea85f847d",
-   "company": "If Insurance",
-   "title": "Analyst",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Gothenburg"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-04",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4486369333/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4486369333/",
-   "source": "linkedin"
-  },
-  {
-   "id": "9957529d1be4",
-   "company": "Implement Consulting Group",
-   "title": "Junior Consultant (m/f/d) Strategy and M&A",
-   "type": "Junior",
-   "areas": [
-    "M&A",
-    "Consulting",
-    "Strategy"
-   ],
-   "cities": [
-    "Zurich"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "apply_url": "https://jobs.smartrecruiters.com/implementconsultinggroup/744000166396084",
-   "ad_url": "https://jobs.smartrecruiters.com/implementconsultinggroup/744000166396084",
-   "source": "smartrecruiters"
-  },
-  {
-   "id": "c5286a0ad252",
-   "company": "Influence AB",
-   "title": "Management Consultant",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4460010445/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4460010445/",
-   "source": "linkedin"
-  },
-  {
-   "id": "e63a882301cc",
-   "company": "Influence AB",
-   "title": "Management Consultant - Transformation Management",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Strategy"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-06",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4486955933/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4486955933/",
-   "source": "linkedin"
-  },
-  {
-   "id": "88abbd0c835b",
-   "company": "Influence AB",
-   "title": "Managementkonsult - Make Change",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=88d154a3dd93b3b1",
-   "ad_url": "https://se.indeed.com/viewjob?jk=88d154a3dd93b3b1",
-   "source": "indeed"
-  },
-  {
-   "id": "96eabbe4c31e",
-   "company": "Influence Tech",
-   "title": "Management Consultant – Technology Transformation",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Strategy"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=003f52a799ff9c3b",
-   "ad_url": "https://se.indeed.com/viewjob?jk=003f52a799ff9c3b",
-   "source": "indeed"
-  },
-  {
-   "id": "eb8885f7e272",
-   "company": "Instabee",
-   "title": "Operations Analyst",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4486793461/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4486793461/",
-   "source": "linkedin"
-  },
-  {
-   "id": "da6e408a0d51",
-   "company": "Inverto | A BCG Company",
-   "title": "(Associate) Consultant in Procurement / Supply Chain Management",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Supply chain"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4141976175/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4141976175/",
-   "source": "linkedin"
-  },
-  {
-   "id": "c73757e354ec",
-   "company": "KPMG Sweden",
-   "title": "Management consultant - People & Change",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4474481253/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4474481253/",
-   "source": "linkedin"
-  },
-  {
-   "id": "1fa3a26e4f2f",
-   "company": "Klarna",
-   "title": "Analyst - Consumer Credit Risk & Underwriting",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-09-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4465049270/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4465049270/",
-   "source": "linkedin"
-  },
-  {
-   "id": "6629d533e450",
-   "company": "Lantmännen",
-   "title": "Business Transformation Analyst",
-   "type": "Junior",
-   "areas": [
-    "Strategy"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4483496007/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4483496007/",
-   "source": "linkedin"
-  },
-  {
-   "id": "e5a2d39e34a0",
-   "company": "Lovable",
-   "title": "Deal Desk Analyst",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4474291802/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4474291802/",
-   "source": "linkedin"
-  },
-  {
-   "id": "4fe6ed464285",
-   "company": "Lovable",
-   "title": "Analytics Engineer",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4454962130/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4454962130/",
-   "source": "linkedin"
-  },
-  {
-   "id": "5e72c3b6b804",
-   "company": "Länsförsäkringar",
-   "title": "Riskanalytiker - vikariat",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-04",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4486097146/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4486097146/",
-   "source": "linkedin"
-  },
-  {
-   "id": "cc5055b4b276",
-   "company": "McKinsey & Company",
-   "title": "Junior Associate - Tech & AI",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4333309718/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4333309718/",
-   "source": "linkedin"
-  },
-  {
-   "id": "fe159ee8d214",
-   "company": "McKinsey & Company",
-   "title": "Consultant - Procurement",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Supply chain"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4485221130/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4485221130/",
-   "source": "linkedin"
-  },
-  {
-   "id": "4bcc78bfedc9",
-   "company": "McKinsey & Company",
-   "title": "Consultant - Product Development",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4479561573/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4479561573/",
-   "source": "linkedin"
-  },
-  {
-   "id": "56bb80b10511",
-   "company": "Moody's Corporation",
-   "title": "Analyst - Sustainable Finance Assessments",
-   "type": "Junior",
-   "areas": [
-    "Finance"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4471883417/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4471883417/",
-   "source": "linkedin"
-  },
-  {
-   "id": "2151a9f4f2b4",
-   "company": "Nasdaq",
-   "title": "Portfolio, Data & Analytics Specialist",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4474770832/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4474770832/",
-   "source": "linkedin"
-  },
-  {
-   "id": "4d4eb97c99f7",
-   "company": "NewCore Business",
-   "title": "Management Consultant | Product Lifecycle Management",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-04",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4486358560/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4486358560/",
-   "source": "linkedin"
-  },
-  {
-   "id": "b9a6eba982b9",
-   "company": "Nordea",
-   "title": "Quantitative Risk Analyst, Credit Portfolio Oversight",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4484927618/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4484927618/",
-   "source": "linkedin"
-  },
-  {
-   "id": "3d4dccab62ea",
-   "company": "Nordea",
-   "title": "Senior/Quantitative Analyst, Credit Risk Stress Testing",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4485371082/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4485371082/",
-   "source": "linkedin"
-  },
-  {
    "id": "a08c6d653688",
    "company": "Nordic Capital",
    "title": "Internship Frankfurt - H1 2027",
@@ -3601,133 +2219,6 @@
    "apply_url": "https://career.nordiccapital.com/jobs/8625381-internship-frankfurt-h1-2027",
    "ad_url": "https://career.nordiccapital.com/jobs/8625381-internship-frankfurt-h1-2027",
    "source": "teamtailor"
-  },
-  {
-   "id": "91bfa847f96a",
-   "company": "Nordiska",
-   "title": "Credit Risk Analyst",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-17",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4478493566/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4478493566/",
-   "source": "linkedin"
-  },
-  {
-   "id": "d995778d7195",
-   "company": "Nordiska",
-   "title": "Junior Credit Risk Analyst",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-17",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4478801084/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4478801084/",
-   "source": "linkedin"
-  },
-  {
-   "id": "381540823f55",
-   "company": "Nordiska",
-   "title": "Data Analyst",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4480277115/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4480277115/",
-   "source": "linkedin"
-  },
-  {
-   "id": "1c92c6593227",
-   "company": "Nordiska",
-   "title": "Business Analyst",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4474961239/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4474961239/",
-   "source": "linkedin"
-  },
-  {
-   "id": "4319cd4b6160",
-   "company": "Nordnet Bank AB",
-   "title": "Data Analyst",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4474284876/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4474284876/",
-   "source": "linkedin"
-  },
-  {
-   "id": "4ed393f45ee6",
-   "company": "Northmill Bank",
-   "title": "Credit Analyst",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-03",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4486889026/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4486889026/",
-   "source": "linkedin"
-  },
-  {
-   "id": "2d8e4e5f8de4",
-   "company": "OSTTRA",
-   "title": "Data Analyst (Early Careers)",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-02",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4484333236/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4484333236/",
-   "source": "linkedin"
   },
   {
    "id": "e68d6d05edb4",
@@ -3996,122 +2487,6 @@
    "source": "workday"
   },
   {
-   "id": "2a151efd9097",
-   "company": "PA Consulting",
-   "title": "Management Consultants within Performance Improvement",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4481143071/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4481143071/",
-   "source": "linkedin"
-  },
-  {
-   "id": "be05a0460687",
-   "company": "PA Consulting",
-   "title": "Management Consultant within Business Transformation",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Strategy"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4478862677/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4478862677/",
-   "source": "linkedin"
-  },
-  {
-   "id": "fde414549929",
-   "company": "PA Consulting",
-   "title": "Management consultants within Transport & Logistics - Stockholm",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Supply chain"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4405004407/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4405004407/",
-   "source": "linkedin"
-  },
-  {
-   "id": "54193a2c40a1",
-   "company": "PA Consulting",
-   "title": "Agile Consultant to PA Consulting",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=680aa013e018c491",
-   "ad_url": "https://se.indeed.com/viewjob?jk=680aa013e018c491",
-   "source": "indeed"
-  },
-  {
-   "id": "7b5053e8daca",
-   "company": "PA Consulting",
-   "title": "Management Consultant till Defence",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=7b259f854c82fb02",
-   "ad_url": "https://se.indeed.com/viewjob?jk=7b259f854c82fb02",
-   "source": "indeed"
-  },
-  {
-   "id": "b4b580e8b2c8",
-   "company": "PIR",
-   "title": "Management Consultant",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=cc9788afd29439d5",
-   "ad_url": "https://se.indeed.com/viewjob?jk=cc9788afd29439d5",
-   "source": "indeed"
-  },
-  {
    "id": "cf087aec8cad",
    "company": "Pareto Securities",
    "title": "Open Application - Investment Banking Internship",
@@ -4131,61 +2506,21 @@
    "source": "teamtailor"
   },
   {
-   "id": "675cb0256bdf",
-   "company": "PostNord",
-   "title": "Business/Data Analyst, Solna",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
+   "id": "a7dde9d06aa7",
+   "company": "Polestar",
+   "title": "Order to Delivery Intern | Norway",
+   "type": "Internship",
+   "areas": [],
    "cities": [
-    "Stockholm"
+    "Oslo"
    ],
    "period": null,
    "deadline": null,
-   "posted": "2026-11-02",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4486417667/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4486417667/",
-   "source": "linkedin"
-  },
-  {
-   "id": "4aade55a219c",
-   "company": "Procure It Right (PIR)",
-   "title": "Management Consultant",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-07-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4438089766/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4438089766/",
-   "source": "linkedin"
-  },
-  {
-   "id": "c5e8b566b8d6",
-   "company": "PwC Sverige",
-   "title": "Associate | Strategy&",
-   "type": "Junior",
-   "areas": [
-    "Strategy"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-04",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4487229910/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4487229910/",
-   "source": "linkedin"
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "apply_url": "https://polestar.teamtailor.com/jobs/8939630-order-to-delivery-intern-norway",
+   "ad_url": "https://polestar.teamtailor.com/jobs/8939630-order-to-delivery-intern-norway",
+   "source": "teamtailor"
   },
   {
    "id": "d31288129bed",
@@ -4243,25 +2578,6 @@
    "apply_url": "https://jobs.smartrecruiters.com/Ramboll3/744000168498454",
    "ad_url": "https://jobs.smartrecruiters.com/Ramboll3/744000168498454",
    "source": "smartrecruiters"
-  },
-  {
-   "id": "ae545659b03d",
-   "company": "Rasulson Consulting AB",
-   "title": "Data Business Analyst",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4474648927/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4474648927/",
-   "source": "linkedin"
   },
   {
    "id": "8ac14d8ce5f3",
@@ -4454,40 +2770,6 @@
    "source": "workday"
   },
   {
-   "id": "1d3c6b14a6b2",
-   "company": "SBAB",
-   "title": "Riskanalytiker - Kreditriskmodeller och Kapitaltäckning",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-01",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4466922206/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4466922206/",
-   "source": "linkedin"
-  },
-  {
-   "id": "a55d5b7abba0",
-   "company": "SBAB",
-   "title": "Kvantitativ Riskanalytiker - Kreditriskanalys & Validering",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-03",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4476030870/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4476030870/",
-   "source": "linkedin"
-  },
-  {
    "id": "01839273d22a",
    "company": "SEB",
    "title": "SEB Tech Trainee Programme 2027-28: AI Research Analyst | SEB, Stockholm",
@@ -4522,158 +2804,6 @@
    "apply_url": "https://jobs.eu.lever.co/seb/7794dc6a-0c5d-4da5-9da3-42137fa12481/apply",
    "ad_url": "https://jobs.eu.lever.co/seb/7794dc6a-0c5d-4da5-9da3-42137fa12481",
    "source": "lever"
-  },
-  {
-   "id": "81cd81327d0b",
-   "company": "SEB",
-   "title": "Quantitative Valuation Analyst | SEB, Stockholm",
-   "type": "Junior",
-   "areas": [
-    "M&A"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-03",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4486845392/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4486845392/",
-   "source": "linkedin"
-  },
-  {
-   "id": "d8d9e0f11135",
-   "company": "SEB",
-   "title": "Business Controller to Corporate and Investment Banking | SEB, Stockholm",
-   "type": "Junior",
-   "areas": [
-    "IB",
-    "Finance"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4484424768/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4484424768/",
-   "source": "linkedin"
-  },
-  {
-   "id": "5a287d42e241",
-   "company": "SEB",
-   "title": "Financial Analyst / Treasury Specialist, Business & Retail Banking | SEB Stockholm",
-   "type": "Junior",
-   "areas": [
-    "Finance"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-02",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4486157002/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4486157002/",
-   "source": "linkedin"
-  },
-  {
-   "id": "e4e1e8766d20",
-   "company": "Saab",
-   "title": "Supply Chain Business Analyst – Digital Enablement",
-   "type": "Junior",
-   "areas": [
-    "Supply chain",
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4485228712/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4485228712/",
-   "source": "linkedin"
-  },
-  {
-   "id": "a94db0e6da2b",
-   "company": "Sonder",
-   "title": "Management Consultant",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-09-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4104325691/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4104325691/",
-   "source": "linkedin"
-  },
-  {
-   "id": "0fc5962b71ef",
-   "company": "Sopra Steria",
-   "title": "Analytics Engineer Stockholm",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4479797595/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4479797595/",
-   "source": "linkedin"
-  },
-  {
-   "id": "ce35881d95c8",
-   "company": "Spotify",
-   "title": "Tax Analyst",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4458575609/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4458575609/",
-   "source": "linkedin"
-  },
-  {
-   "id": "3ba621da6b23",
-   "company": "Stockholm Exergi",
-   "title": "Treasury Analyst",
-   "type": "Junior",
-   "areas": [
-    "Finance"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4488002842/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4488002842/",
-   "source": "linkedin"
   },
   {
    "id": "80128bdb73f7",
@@ -4732,82 +2862,6 @@
    "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Zrich/Praktikum-in-der-Steuerberatung--6-Monate-_620660WD/apply",
    "ad_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Zrich/Praktikum-in-der-Steuerberatung--6-Monate-_620660WD",
    "source": "workday"
-  },
-  {
-   "id": "f7c878e74d03",
-   "company": "Swedbank",
-   "title": "Data Scientist till Savings Performance",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4481873589/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4481873589/",
-   "source": "linkedin"
-  },
-  {
-   "id": "780a872b2f00",
-   "company": "Swedbank",
-   "title": "Business Data Steward (3rd party Data Domain, Group Procurement)",
-   "type": "Junior",
-   "areas": [
-    "Supply chain"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4482543063/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4482543063/",
-   "source": "linkedin"
-  },
-  {
-   "id": "ae34531c5b64",
-   "company": "Tata Consultancy Services",
-   "title": "Business Consultant – Supply Chain (Planning)",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Supply chain"
-   ],
-   "cities": [
-    "Gothenburg"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-17",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4477589135/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4477589135/",
-   "source": "linkedin"
-  },
-  {
-   "id": "9c3c325ec503",
-   "company": "Tata Consultancy Services",
-   "title": "Business Consultant – Supply Chain (Procurement & Distribution)",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Supply chain"
-   ],
-   "cities": [
-    "Gothenburg"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-11-03",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4486065626/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4486065626/",
-   "source": "linkedin"
   },
   {
    "id": "c0a7fe78e153",
@@ -4905,65 +2959,6 @@
    "source": "workday"
   },
   {
-   "id": "e79dd3a7ed71",
-   "company": "Ugam Solutions Pvt. Ltd.",
-   "title": "Analytics Consultant",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-09-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4458720410/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4458720410/",
-   "source": "linkedin"
-  },
-  {
-   "id": "b2f656f60680",
-   "company": "VASS Sweden",
-   "title": "Konsult inom data & analytics",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-09-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4455883567/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4455883567/",
-   "source": "linkedin"
-  },
-  {
-   "id": "c85a8453adcf",
-   "company": "Vaimo",
-   "title": "Business Solution Consultant (Digital Discovery)",
-   "type": "Junior",
-   "areas": [
-    "Consulting"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": null,
-   "first_seen": "2026-11-07",
-   "apply_url": "https://se.indeed.com/viewjob?jk=a57433e17f8f1442",
-   "ad_url": "https://se.indeed.com/viewjob?jk=a57433e17f8f1442",
-   "source": "indeed"
-  },
-  {
    "id": "91ae4c276afd",
    "company": "Vattenfall",
    "title": "Traineeship WarmteCarrousel",
@@ -4979,117 +2974,6 @@
    "apply_url": "https://jobs.smartrecruiters.com/vattenfall/744000158444999",
    "ad_url": "https://jobs.smartrecruiters.com/vattenfall/744000158444999",
    "source": "smartrecruiters"
-  },
-  {
-   "id": "f96703e5f28b",
-   "company": "Volvo Group",
-   "title": "Volvo Group Graduate Program 2027 - Technology Exploration Manager",
-   "type": "Graduate",
-   "areas": [],
-   "cities": [
-    "Gothenburg"
-   ],
-   "period": "2027",
-   "deadline": null,
-   "posted": "2026-10-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4482852386/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4482852386/",
-   "source": "linkedin"
-  },
-  {
-   "id": "f376e3601beb",
-   "company": "Volvo Group",
-   "title": "Volvo Group Graduate Program 2027 - Business Development & Digitalization Engineer",
-   "type": "Graduate",
-   "areas": [
-    "Strategy"
-   ],
-   "cities": [
-    "Gothenburg"
-   ],
-   "period": "2027",
-   "deadline": null,
-   "posted": "2026-10-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4482864277/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4482864277/",
-   "source": "linkedin"
-  },
-  {
-   "id": "0fbc19e9b2c2",
-   "company": "Volvo Group",
-   "title": "Volvo Group Graduate Program 2027 - Digital Transformation & Business Development",
-   "type": "Graduate",
-   "areas": [
-    "Strategy"
-   ],
-   "cities": [
-    "Gothenburg"
-   ],
-   "period": "2027",
-   "deadline": null,
-   "posted": "2026-10-24",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4482854438/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4482854438/",
-   "source": "linkedin"
-  },
-  {
-   "id": "72a9006ff974",
-   "company": "XLENT",
-   "title": "Teknisk Business Analyst",
-   "type": "Junior",
-   "areas": [
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4484570568/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4484570568/",
-   "source": "linkedin"
-  },
-  {
-   "id": "cf9b55316117",
-   "company": "Zaver",
-   "title": "Credit Analyst",
-   "type": "Junior",
-   "areas": [],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-10-31",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4485364084/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4485364084/",
-   "source": "linkedin"
-  },
-  {
-   "id": "c034b99828ee",
-   "company": "dentsu",
-   "title": "Analytics Consultant",
-   "type": "Junior",
-   "areas": [
-    "Consulting",
-    "Analytics"
-   ],
-   "cities": [
-    "Stockholm"
-   ],
-   "period": null,
-   "deadline": null,
-   "posted": "2026-07-07",
-   "first_seen": "2026-11-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4436538504/",
-   "ad_url": "https://www.linkedin.com/jobs/view/4436538504/",
-   "source": "linkedin"
   }
  ],
  "sources": [
@@ -5162,13 +3046,13 @@
   {
    "name": "SEB",
    "ok": true,
-   "count": 116,
+   "count": 112,
    "error": null
   },
   {
    "name": "Swedbank",
    "ok": true,
-   "count": 71,
+   "count": 77,
    "error": null
   },
   {
@@ -5180,19 +3064,19 @@
   {
    "name": "Avanza",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": null
   },
   {
    "name": "Nordnet",
    "ok": true,
-   "count": 17,
+   "count": 15,
    "error": null
   },
   {
    "name": "SBAB",
    "ok": true,
-   "count": 15,
+   "count": 16,
    "error": null
   },
   {
@@ -5204,7 +3088,7 @@
   {
    "name": "Skandia",
    "ok": true,
-   "count": 23,
+   "count": 26,
    "error": null
   },
   {
@@ -5216,7 +3100,7 @@
   {
    "name": "Roland Berger",
    "ok": true,
-   "count": 216,
+   "count": 212,
    "error": null
   },
   {
@@ -5234,13 +3118,13 @@
   {
    "name": "Implement Consulting Group",
    "ok": true,
-   "count": 61,
+   "count": 62,
    "error": null
   },
   {
    "name": "PA Consulting",
    "ok": true,
-   "count": 171,
+   "count": 178,
    "error": null
   },
   {
@@ -5252,7 +3136,7 @@
   {
    "name": "Ramboll Management Consulting",
    "ok": true,
-   "count": 1126,
+   "count": 1157,
    "error": null
   },
   {
@@ -5294,7 +3178,7 @@
   {
    "name": "Deloitte Sweden",
    "ok": true,
-   "count": 106,
+   "count": 108,
    "error": null
   },
   {
@@ -5402,7 +3286,7 @@
   {
    "name": "Polestar",
    "ok": true,
-   "count": 13,
+   "count": 14,
    "error": null
   },
   {
@@ -5444,13 +3328,13 @@
   {
    "name": "Vattenfall",
    "ok": true,
-   "count": 357,
+   "count": 366,
    "error": null
   },
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1373,
+   "count": 1382,
    "error": null
   },
   {
@@ -5510,7 +3394,7 @@
   {
    "name": "Voi",
    "ok": true,
-   "count": 93,
+   "count": 85,
    "error": null
   },
   {
@@ -5522,13 +3406,13 @@
   {
    "name": "Trustly",
    "ok": true,
-   "count": 42,
+   "count": 39,
    "error": null
   },
   {
    "name": "JobTech",
    "ok": true,
-   "count": 1942,
+   "count": 2030,
    "error": null
   }
  ],
