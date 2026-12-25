@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "jobs": [
   {
    "id": "a5b0e3fc88dc",
@@ -3155,7 +3155,7 @@
   {
    "name": "Ramboll Management Consulting",
    "ok": true,
-   "count": 1162,
+   "count": 1159,
    "error": null
   },
   {
@@ -3305,7 +3305,7 @@
   {
    "name": "Polestar",
    "ok": true,
-   "count": 14,
+   "count": 15,
    "error": null
   },
   {
@@ -3347,13 +3347,13 @@
   {
    "name": "Vattenfall",
    "ok": true,
-   "count": 367,
+   "count": 369,
    "error": null
   },
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1397,
+   "count": 1402,
    "error": null
   },
   {
@@ -3431,7 +3431,7 @@
   {
    "name": "JobTech",
    "ok": true,
-   "count": 2029,
+   "count": 2006,
    "error": null
   }
  ],
