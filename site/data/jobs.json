@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "jobs": [
   {
    "id": "a5b0e3fc88dc",
@@ -3071,7 +3071,7 @@
   {
    "name": "Swedbank",
    "ok": true,
-   "count": 78,
+   "count": 76,
    "error": null
   },
   {
@@ -3353,7 +3353,7 @@
   {
    "name": "H&M Group",
    "ok": true,
-   "count": 1402,
+   "count": 1397,
    "error": null
   },
   {
@@ -3431,7 +3431,7 @@
   {
    "name": "JobTech",
    "ok": true,
-   "count": 2006,
+   "count": 1993,
    "error": null
   }
  ],
